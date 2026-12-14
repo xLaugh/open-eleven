@@ -986,18 +986,6 @@ body { color: var(--text-0); }
 /* Titres d'écran : ils reçoivent le focus au changement d'écran sans afficher de cadre. */
 [tabindex="-1"]:focus { outline: none; }
 
-/* Mouvement réduit : les animations se terminent aussitôt, les confettis disparaissent. */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    animation-delay: 0s !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-  .confetti-piece { display: none; }
-}
-
 .recap-why { margin: 8px 0; font-size: 0.78rem; line-height: 1.9; color: var(--text-1); }
 .why-title { display: block; font-weight: 800; }
 .why-part { display: inline-block; margin: 0 4px 0 0; padding: 0 8px; border-radius: 999px; font-weight: 700; white-space: nowrap; }

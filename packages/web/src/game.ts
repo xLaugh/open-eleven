@@ -10,9 +10,7 @@ import { Engine } from "@open-eleven/engine";
   "use strict";
   const E = Engine;
 
-  // Mouvement réduit demandé par le système : plus de suspense artificiel ni de confettis.
-  const REDUCED_MOTION = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const SUSPENSE_DELAY = REDUCED_MOTION ? 0 : 420;
+  const SUSPENSE_DELAY = 420;
 
   // --- État de session ---------------------------------------------------
   let G = null; // carrière du joueur
@@ -4080,7 +4078,6 @@ import { Engine } from "@open-eleven/engine";
   }
 
   function spawnConfetti(container, count = 30) {
-    if (REDUCED_MOTION) return;
     const colors = ["#d9b45c", "#f0d38c", "#4f7cff", "#4caf7d", "#ffffff"];
     for (let i = 0; i < count; i++) {
       const piece = document.createElement("span");
