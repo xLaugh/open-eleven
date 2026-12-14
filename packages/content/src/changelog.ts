@@ -19,6 +19,27 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "10.96",
+    date: "2026-12-14",
+    title: "Cours de langue et choix mélangés",
+    items: [
+      { kind: "new", text: "Trois nouveaux événements de langue à l'étranger : un tandem avec un coéquipier local, une application travaillée chaque soir, ou un stage intensif pendant la trêve — chacun avec son coût et son bénéfice." },
+      { kind: "balance", text: "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage." },
+    ],
+  },
+  {
+    version: "10.95",
+    date: "2026-12-14",
+    title: "Langues, mentor et note expliquée",
+    items: [
+      { kind: "new", text: "Les langues : chaque joueur grandit avec la sienne. Jouer dans un pays dont vous ne parlez pas la langue pèse sur le vestiaire, le coach, le moral et la note, jusqu'à ce que vous l'appreniez. Une fois parlée, vous vous sentez chez vous, et un joueur lancé de bonne heure, mental et sociable, apprend plus vite. Une langue qu'on ne pratique plus se rouille." },
+      { kind: "new", text: "Les offres du mercato montrent la langue du pays (« ✓ » si vous la parlez, sinon votre niveau), et le profil liste vos langues. Nouveau trait : Polyglotte, pour ceux qui en parlent quatre." },
+      { kind: "new", text: "Trois nouveaux événements de langue : immersion en famille d'accueil, coéquipier étranger dont vous êtes le seul interprète, interview en direct dans la langue d'un autre pays. Les événements d'intégration existants font maintenant vraiment progresser votre niveau." },
+      { kind: "new", text: "Le bilan de saison détaille ce qui a pesé dans votre note : niveau de jeu, forme, temps de jeu, langue, production et réussite du moment." },
+      { kind: "new", text: "Un mentor dans le vestiaire : un cadre vous propose de vous prendre sous son aile, vous l'écoutez, vous le tenez à distance ou vous lui disputez sa place. Il revient plus tard, avec son conseil, puis pour son hommage. Votre agent, lui aussi, revient quand un grand club frappe à la porte." },
+    ],
+  },
+  {
     version: "10.94",
     date: "2026-11-07",
     title: "Nouveaux scénarios et dépenses de carrière",

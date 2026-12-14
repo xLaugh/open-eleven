@@ -14,7 +14,7 @@ import { ARAB_CUP, ARAB_CUP_STAGES, AWARDS, COMPETITIONS, CONTINENTAL_BALLON, CO
 import { LEVELS } from "./clubs";
 import { BALANCE } from "./balance";
 import { CHANGELOG } from "./changelog";
-import { COUNTRIES } from "./countries";
+import { COUNTRIES, LANGUAGES } from "./countries";
 import { EVENTS, MICRO_EVENTS } from "./events";
 import { KEY_MOMENTS } from "./moments";
 import { NATIONALITIES } from "./nations";
@@ -45,7 +45,7 @@ export const TRANSLATABLE_STRUCTURES: Record<string, unknown> = {
   NATIONAL_CUPS, NATIONS_LEAGUE, ROLES, LEVELS, PERKS, HEADLINES, WORLD_NEWS,
   RIVAL_NEWS_GOOD, RIVAL_NEWS_BAD, RIVAL_NEWS_AHEAD, RIVAL_NEWS_BEHIND, UNTAKEN_PATH_TEMPLATES,
   WC_STAGES, WC_STAGES_48, YOUTH_STAGES, YOUTH_TIERS, OLYMPIC_STAGES, NL_STAGES, ARAB_CUP, ARAB_CUP_STAGES, GAMES_STAGES,
-  REGIONAL_GAMES, COUNTRIES, NATIONALITIES, STREAK_MILESTONES,
+  REGIONAL_GAMES, COUNTRIES, NATIONALITIES, STREAK_MILESTONES, LANGUAGES,
   // Paliers de sponsoring : title/text du palier, labelBase/desc des offres.
   SPONSOR_TIERS,
   // Achats de l'intersaison (nom et description).

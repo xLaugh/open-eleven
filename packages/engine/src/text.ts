@@ -4,6 +4,7 @@ import { deOf } from "./utils";
 import { subNat } from "./country-names";
 import { dualNatOf, altNatOf } from "./nationality";
 import { countryOf } from "./clubs";
+import { agentName, mentorName } from "./bonds";
 import type { CareerState, TextVars } from "./types";
 import { CONTINENTAL_CUPS, ENGINE_TEXT } from "@open-eleven/content";
 
@@ -24,6 +25,8 @@ export function renderText(s: CareerState, text: string, extra?: TextVars): stri
     .replace(/\bde \{name\}/g, of(s.name))
     .replace(/\{club\}/g, s.club.name)
     .replace(/\{coach\}/g, s.coach)
+    .replace(/\{mentor\}/g, () => mentorName(s)) // personnages récurrents (cf. bonds.ts)
+    .replace(/\{agent\}/g, () => agentName(s))
     .replace(/\{contCup\}/g, contCup) // coupe continentale du club (Europe/Amériques/Afrique…)
     .replace(/\{name\}/g, s.name)
     .replace(/\{year\}/g, String(s.year))

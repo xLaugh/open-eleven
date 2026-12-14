@@ -91,7 +91,7 @@ export function playDevSeason(s: CareerState, lvl: LevelId) {
     cleanSheets: s.position.id === "gk" ? Math.max(0, Math.round(dm * (0.24 + ovr(s) / 280) * (arch.cs || 1) * rand(0.8, 1.2))) : 0,
   };
   // Note rapportée au niveau de CETTE équipe (gap sous l'équipe première).
-  let rating = 6.3 + (ovr(s) - (BALANCE.expectedLevel[lvl] - B.gap[squad])) / 12 + (s.form - 60) / 90 + (arch.rating || 0);
+  let rating = 6.3 + (ovr(s) - (BALANCE.expectedLevel[lvl] - B.gap[squad])) / 12 + (s.form - 60) / 90 + (arch.rating || 0) + (report.langRating || 0);
   if (s.position.id !== "gk") {
     const expGA = dm * (s.position.goalRate + s.position.assistRate) * B.edge[squad];
     rating += clamp((dev.goals + dev.assists - expGA * 0.9) / 24, -0.6, 1.2);

@@ -4,7 +4,8 @@ import { rng } from "./rng";
 import { clamp, rand, randInt, pick, weightedRandom } from "./utils";
 import { tx } from "./text";
 import { applyFx } from "./effects";
-import { foreignLangFor, netImpact } from "./events";
+import { netImpact } from "./events";
+import { foreignLangFor, languageSeason } from "./languages";
 import { keyMomentFor, playKeyMoment } from "./moments";
 import { isWorldCupYear, playWorldCup, isContinentalYear, noteCompScorer, noteNatRun, updateNatNumber, playContinental, isNationsLeagueYear, playNationsLeague, isOlympicYear, playOlympics, isArabCupYear, isArabNation, playArabCup, regionalGamesOf, playRegionalGames, storyWcFinalFor, youthSelections } from "./international";
 import { reviewRole, playingTimeFactor } from "./role";
@@ -110,17 +111,30 @@ export function playSeason(s: CareerState) {
     : 0;
 
   // Note de saison
-  let rating = 5.4 + (ovr(s) - 62) / 14 + (s.form - 60) / 90 + (pt - 0.7) * 0.8 + (arch.rating || 0);
+  // Chaque terme de la note est gardé à part (report.ratingParts) pour que le bilan explique la note.
+  const parts: { id: string; v: number }[] = [
+    { id: "level", v: (ovr(s) - 62) / 14 },
+    { id: "form", v: (s.form - 60) / 90 },
+    { id: "time", v: (pt - 0.7) * 0.8 },
+    { id: "style", v: arch.rating || 0 },
+    { id: "lang", v: report.langRating || 0 },
+  ];
+  let rating = 5.4 + parts.reduce((sum, p) => sum + p.v, 0);
   // Rendement offensif : buts ET passes décisives (les passes ne comptaient
   // PAS avant). Rapporté à l'attendu du poste → neutre pour une saison type,
   // franchement positif pour une vraie production. Un jeune qui plante 15 G/A
   // n'est plus "en échec" juste parce que son OVR est encore modeste.
   if (s.position.id !== "gk") {
     const expGA = matches * (s.position.goalRate + s.position.assistRate);
-    rating += clamp((report.goals + report.assists - expGA * 0.9) / 24, -0.6, 1.6);
+    const output = clamp((report.goals + report.assists - expGA * 0.9) / 24, -0.6, 1.6);
+    rating += output;
+    parts.push({ id: "output", v: output });
   }
+  const base = rating;
   rating = clamp(rating + rand(-0.35, 0.45), 3.5, 9.9);
+  parts.push({ id: "day", v: rating - base }); // le hasard de la saison, plafonds compris
   report.rating = Math.round(rating * 10) / 10;
+  report.ratingParts = parts.map((p) => ({ id: p.id, v: Math.round(p.v * 10) / 10 })).filter((p) => p.v !== 0);
 
   // Trophées collectifs & destin du club (titre, montée, barrage, relégation)
   // Sommet de la pyramide DE LA NATION (division affichée « D1 »/« Élite »),
@@ -954,4 +968,6 @@ export function seasonPrelude(s: CareerState, report: SeasonReport) {
     s.form = clamp(s.form - randInt(2, 8), 5, 100);
     s.moral = clamp(s.moral - randInt(0, 6), 5, 100);
   }
+  // La langue du pays : barrière ou aisance, puis apprentissage (sans hasard).
+  languageSeason(s, report);
 }

@@ -10,7 +10,9 @@ import { Engine } from "@open-eleven/engine";
   "use strict";
   const E = Engine;
 
-  const SUSPENSE_DELAY = 420;
+  // Mouvement réduit demandé par le système : plus de suspense artificiel ni de confettis.
+  const REDUCED_MOTION = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const SUSPENSE_DELAY = REDUCED_MOTION ? 0 : 420;
 
   // --- État de session ---------------------------------------------------
   let G = null; // carrière du joueur
@@ -42,6 +44,12 @@ import { Engine } from "@open-eleven/engine";
   function showScreen(id) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
     $(id).classList.add("active");
+    // Le focus suit l'écran : un lecteur d'écran annonce le titre, et le clavier repart du haut de la page.
+    const heading = $(id).querySelector("h1, h2") as HTMLElement | null;
+    if (heading) {
+      heading.setAttribute("tabindex", "-1");
+      try { heading.focus({ preventScroll: true }); } catch (_) { /* focus indisponible : sans conséquence */ }
+    }
     // De retour sur l'accueil : recompte les invitations reçues pour rafraîchir
     // les pastilles Amis/Duels sans attendre le prochain sondage.
     if (id === "screen-home") {
@@ -77,6 +85,22 @@ import { Engine } from "@open-eleven/engine";
     card.dataset.locked = "1";
     card.querySelectorAll(".opt-btn").forEach((b) => { b.disabled = true; });
     return false;
+  }
+
+  // Mélange COSMÉTIQUE de l'ordre d'affichage des options d'un choix narratif
+  // (événement de saison, moment décisif) : sans ça, une option placée toujours
+  // à la même position dans le tableau avantagerait une stratégie « toujours la
+  // 3ᵉ ». Le choiceLog enregistre l'index dans le tableau ORIGINAL (indexOf /
+  // findIndex sur currentEvent.options), donc le serveur rejoue la bonne option
+  // quoi qu'il arrive : ce mélange ne doit JAMAIS consommer le rng() semé du
+  // moteur, d'où Math.random() ici et nulle part ailleurs.
+  function shuffled(arr: any[]): any[] {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
   }
 
   // Année du premier contrat pro. PAS BALANCE.startYear : le mode Histoire
@@ -290,6 +314,7 @@ import { Engine } from "@open-eleven/engine";
       ...devRowsHtml(G),
       ...((G.captainMatches || 0) > 0 ? [statRowHtml("©️ Matchs comme capitaine", G.captainMatches)] : []),
       statRowHtml("OVR max", G.peakOvr),
+      statRowHtml(T("🗣️ Langues"), langsLine(G)),
       statRowHtml(T("{flag} Sélections", { flag: flagHtml(G.nationality) }), G.natTeam.caps),
       // Numéro en sélection : absent tant qu'on n'a pas été convoqué.
       ...(G.natTeam.number ? [statRowHtml(T("👕 Numéro en sélection"), "n°" + G.natTeam.number)] : []),
@@ -821,7 +846,9 @@ import { Engine } from "@open-eleven/engine";
 
     // Les options conditionnelles (statut, réputation…) ne sont montrées
     // que si le joueur y a accès : les portes de sortie dépendent du vécu.
-    const visibleOptions = currentEvent.options.filter((opt) => E.optionEligible(G, opt));
+    // L'ordre d'AFFICHAGE est mélangé (shuffled) : seul l'index original,
+    // journalisé dans choiceLog, compte pour le rejeu serveur.
+    const visibleOptions = shuffled(currentEvent.options.filter((opt) => E.optionEligible(G, opt)));
     // Les LIBELLÉS passent par renderText au même titre que le texte : sans ça,
     // « Rester fidèle à {nat} » s'affichait tel quel sur le bouton, alors que
     // l'énoncé au-dessus, lui, était correctement rendu.
@@ -908,7 +935,9 @@ import { Engine } from "@open-eleven/engine";
     // seulement échappés — un {club} dans un libellé s'afficherait sinon
     // littéralement sur le bouton.
     const rt = (v) => esc(E.renderText(G, v || ""));
-    const optionsHtml = moment.options
+    // Ordre d'affichage mélangé (cosmétique) : le journal de duel garde
+    // l'index original via findIndex sur moment.options (cf. processMomentQueue).
+    const optionsHtml = shuffled(moment.options)
       .map((opt) => `<button class="opt-btn" data-km="${opt.id}">${opt.hint ? `<span class="opt-hint">${rt(opt.hint)}</span>` : ""}${rt(opt.label)}</button>`)
       .join("");
     showCard(`
@@ -1002,10 +1031,15 @@ import { Engine } from "@open-eleven/engine";
       const img = offer.club.img ? `<img class="club-logo" src="${encodeURI(offer.club.img)}" alt="" />` : "";
       const role = ROLES[offer.role != null ? offer.role : 2];
       const roleChip = role ? `<span class="role-chip role-${role.id}" title="${esc(role.desc)}">${role.icon} ${esc(role.label)}</span>` : "";
+      // Langue du pays : parlée (✓, vous serez à l'aise) ou à apprendre (la barrière pèse sur les premières saisons).
+      const lg = E.langStatus(G, offer.club.countryId);
+      const langChip = (lg.abroad || !lg.fluent)
+        ? ` <span class="lang-chip${lg.fluent ? " lang-ok" : ""}" title="${esc(lg.fluent ? T("Vous parlez cette langue : vous serez à l'aise dès l'arrivée.") : T("Vous ne la parlez pas encore : la barrière de la langue pèsera sur vos premières saisons."))}">🗣️ ${esc(capitalize(lg.name))} ${lg.fluent ? "✓" : lg.level + " %"}</span>`
+        : "";
       buttons += `<button class="opt-btn" data-offer="${i}">
         <span class="opt-hint">${offer.gulf ? "💰 " : ""}${esc(E.divShort(E.lvlOf(G, offer.club), offer.club.countryId))}</span>
         ${img}${esc(offer.club.name)}${offer.club.colors ? ` ${offer.club.colors}` : ""} ${flagHtml(cc)} — ${T("{salary}/an · indemnité {fee}", { salary: E.fmtMoney(offer.salary), fee: E.fmtMoney(offer.fee) })}
-        <span class="opt-role">${T("Statut proposé :")} ${roleChip}</span></button>`;
+        <span class="opt-role">${T("Statut proposé :")} ${roleChip}${langChip}</span></button>`;
     });
     let legendLine = "";
     if (legendGuest && !legendGuestUsed && offers.length) {
@@ -1616,6 +1650,7 @@ import { Engine } from "@open-eleven/engine";
         <div class="recap-cell"><span class="recap-num">${report.rating.toFixed(1)}</span><span class="recap-lbl">Note</span></div>
       </div>
       ${seasonLine}
+      ${ratingWhyHtml(report)}
       ${trophyLine ? `<p class="recap-trophies">${trophyLine}</p>` : ""}
       ${report.ballonRank && report.ballonRank > 1 ? `<p class="recap-trophies">⭐ Classement Ballon d'Or : <strong>${report.ballonRank}ᵉ</strong></p>` : ""}
       ${awardsHtml}
@@ -3399,6 +3434,27 @@ import { Engine } from "@open-eleven/engine";
 
   // `value` peut provenir d'un lien de duel partagé (données non fiables) :
   // il est TOUJOURS échappé. Les libellés, eux, sont générés en interne.
+  // « Ce qui a pesé dans la note » : chaque terme du calcul de la saison, signé. Rien n'est caché au joueur.
+  function ratingWhyHtml(report) {
+    if (report.squad || !report.ratingParts || !report.ratingParts.length) return "";
+    const labels = {
+      level: T("Niveau de jeu"), form: T("Forme"), time: T("Place dans le onze"), style: T("Style de jeu"),
+      lang: T("Langue"), output: T("Production"), day: T("Réussite du moment"),
+    };
+    const parts = report.ratingParts.map((p) => `<span class="why-part ${p.v > 0 ? "why-up" : "why-down"}">${esc(labels[p.id] || p.id)} ${p.v > 0 ? "+" : "−"}${Math.abs(p.v).toFixed(1)}</span>`);
+    return `<p class="recap-why"><span class="why-title">${T("📊 Ce qui a pesé dans la note")}</span> ${parts.join("")}</p>`;
+  }
+
+  function capitalize(w) { return w ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+
+  // « Français, Espagnol, Anglais 45 % » : les langues parlées d'abord, puis celles qu'on apprend.
+  function langsLine(s) {
+    const langs = E.langsOf(s);
+    return Object.keys(langs).sort((a, b) => langs[b] - langs[a])
+      .map((id) => capitalize(E.langName(id)) + (langs[id] >= E.FLUENT ? "" : " " + langs[id] + " %"))
+      .join(", ");
+  }
+
   function statRowHtml(label, value, gold?) {
     return `<div class="stat-row${gold ? " trophy-earned" : ""}"><span class="stat-label">${label}</span><span class="stat-value">${esc(value)}</span></div>`;
   }
@@ -4024,6 +4080,7 @@ import { Engine } from "@open-eleven/engine";
   }
 
   function spawnConfetti(container, count = 30) {
+    if (REDUCED_MOTION) return;
     const colors = ["#d9b45c", "#f0d38c", "#4f7cff", "#4caf7d", "#ffffff"];
     for (let i = 0; i < count; i++) {
       const piece = document.createElement("span");

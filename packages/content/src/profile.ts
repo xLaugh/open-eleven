@@ -123,4 +123,5 @@ export const TRAITS: Dict<Named> = {
   genius: { name: "Génie précoce", icon: "✨", desc: "Un talent qui saute aux yeux." },
   party: { name: "Fêtard", icon: "🥂", desc: "Les nuits sont longues, les matins difficiles." },
   zen: { name: "Zen", icon: "🧘", desc: "Imperturbable, quoi qu'il arrive." },
+  polyglot: { name: "Polyglotte", icon: "🌐", desc: "Les langues vous viennent vite : où que vous jouiez, vous êtes chez vous en quelques mois." },
 };

@@ -11,6 +11,7 @@ import { squadForClub } from "./squad";
 import { salaryFor } from "./transfers";
 import { clubHomeOf, continentOf, countryOf, lvlOf } from "./clubs";
 import { ovr } from "./player";
+import { initLangs } from "./languages";
 import type { CareerState, NewCareerOptions } from "./types";
 import { BALANCE, COACH_NAMES, ENTOURAGES, LIFESTYLES, NAME_POOLS, TRAJECTORIES } from "@open-eleven/content";
 
@@ -157,6 +158,7 @@ export function newCareer(opts: NewCareerOptions) {
   //   comme pour tout le reste du profil imposé.
   const rolled = rollDualNat(s);
   s.dualNat = opts.dualNat !== undefined ? (opts.dualNat || null) : rolled;
+  initLangs(s); // après la seconde nationalité : elle apporte parfois une langue
   s.peakOvr = ovr(s);
   return s;
 }

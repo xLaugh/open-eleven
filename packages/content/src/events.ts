@@ -614,11 +614,11 @@ export const EVENTS: GameEvent[] = [
     text: "Trois mois à l'étranger, et vous ne comprenez toujours pas les consignes tactiques sans traducteur. Le coach commence à s'agacer de devoir répéter.",
     options: [
       { label: "Prendre des cours intensifs tous les soirs", outcomes: [
-        { weight: 70, text: "Six mois plus tard, vous parlez en réunion vidéo. Le vestiaire vous adopte pour de bon.", fx: { m: 7, team: 12, coach: 8, c: 4 } },
-        { weight: 30, text: "Les cours s'ajoutent à la charge d'entraînement. Vous êtes épuisé.", fx: { form: -6, m: 4, team: 5 } },
+        { weight: 70, text: "Six mois plus tard, vous parlez en réunion vidéo. Le vestiaire vous adopte pour de bon.", fx: { m: 7, team: 12, coach: 8, c: 4, lang: 40 } },
+        { weight: 30, text: "Les cours s'ajoutent à la charge d'entraînement. Vous êtes épuisé.", fx: { form: -6, m: 4, team: 5, lang: 20 } },
       ] },
       { label: "M'appuyer sur un coéquipier qui parle ma langue", outcomes: [
-        { weight: 55, text: "Il devient votre interprète et votre meilleur ami. Vous survivez très bien ainsi.", fx: { team: 7, mor: 5 } },
+        { weight: 55, text: "Il devient votre interprète et votre meilleur ami. Vous survivez très bien ainsi.", fx: { team: 7, mor: 5, lang: 6 } },
         { weight: 45, text: "Vous vous enfermez dans une bulle. Le reste du groupe vous reste étranger.", fx: { team: -8, coach: -5, mor: -5 } },
       ] },
     ],
@@ -2776,8 +2776,8 @@ export const EVENTS: GameEvent[] = [
         { weight: 45, text: "Le retour s'organise, avec une petite concession sportive assumée.", fx: { mor: 8, rep: -2, transfer: { d: -1, home: true } } },
       ] },
       { label: "Serrer les dents et s'intégrer pour de bon", outcomes: [
-        { weight: 55, text: "Cours de langue intensifs, sorties avec les coéquipiers : le déclic arrive enfin.", fx: { m: 5, mor: 6, c: 3, trait: "zen" } },
-        { weight: 45, text: "Le vague à l'âme reste votre colocataire. Vous jouez, mais sans joie.", fx: { mor: -6, form: -4 } },
+        { weight: 55, text: "Cours de langue intensifs, sorties avec les coéquipiers : le déclic arrive enfin.", fx: { m: 5, mor: 6, c: 3, trait: "zen", lang: 30 } },
+        { weight: 45, text: "Le vague à l'âme reste votre colocataire. Vous jouez, mais sans joie.", fx: { mor: -6, form: -4, lang: 8 } },
       ] },
     ],
   },
@@ -3683,7 +3683,7 @@ export const EVENTS: GameEvent[] = [
           {
             weight: 100,
             text: "Trois mois plus tard, vous plaisantez avec tout le monde. Le groupe vous adopte pour de bon.",
-            fx: { team: 7, mor: 5, m: 2 }
+            fx: { team: 7, mor: 5, m: 2, lang: 45 }
           }
         ]
       },
@@ -3693,7 +3693,7 @@ export const EVENTS: GameEvent[] = [
           {
             weight: 55,
             text: "Les buts n'ont pas besoin de traduction : le respect vient quand même.",
-            fx: { rep: 3, team: 2 }
+            fx: { rep: 3, team: 2, lang: 8 }
           },
           {
             weight: 45,
@@ -5879,6 +5879,212 @@ export const EVENTS: GameEvent[] = [
       ] },
     ],
   },
+  // ══════════════ LANGUES (v10.95) — à la fin : l'ordre du tableau fixe le tirage ══════════════
+  {
+    id: "ev_lang_immersion", cat: "Vie perso", icon: "🗣️", w: 12,
+    cond: { aMin: 16, aMax: 28, abroad: true, foreignLang: true },
+    text: "Nouveau pays, nouveau vestiaire : on y parle une langue que vous ne maîtrisez pas encore. Le club vous propose de vous aider à vous y mettre.",
+    options: [
+      { label: "Vivre chez une famille du pays", hint: "Immersion", outcomes: [
+        { weight: 65, text: "Trois mois d'immersion totale : vous finissez par rêver dans la langue du pays. Le vestiaire n'en revient pas.", fx: { lang: 45, team: 5, mor: -2 } },
+        { weight: 35, text: "Le dépaysement est total, parfois pesant, mais les progrès sont bien réels.", fx: { lang: 32, mor: -5, m: 2 } },
+      ] },
+      { label: "Prendre des cours particuliers deux fois par semaine", outcomes: [
+        { weight: 75, text: "Des progrès réguliers, sans sacrifier la récupération.", fx: { lang: 25, m: 2 } },
+        { weight: 25, text: "Les cours s'enchaînent avec les entraînements. Vous apprenez, mais vous êtes cuit.", fx: { lang: 20, form: -4 } },
+      ] },
+      { label: "Se débrouiller avec les gestes et un traducteur", hint: "Facile, mais risqué", outcomes: [
+        { weight: 50, text: "Ça passe… à peu près. Les consignes arrivent avec un temps de retard.", fx: { lang: 5, team: -2, coach: -2 } },
+        { weight: 50, text: "Les malentendus s'accumulent : le coach s'agace, le vestiaire vous garde à distance.", fx: { lang: 3, team: -5, coach: -4, mor: -3 } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_lang_interpreter", cat: "Vestiaire", icon: "🤝", w: 10,
+    cond: { aMin: 20, aMax: 38, minLangs: 2, minRep: 20 },
+    text: "Un nouveau coéquipier débarque d'un pays lointain. Personne ne le comprend dans le vestiaire, sauf vous : vous parlez sa langue.",
+    options: [
+      { label: "Devenir son guide au quotidien", outcomes: [
+        { weight: 70, text: "Il vous doit son intégration, et le vestiaire vous prend pour le ciment du groupe.", fx: { team: 10, coach: 4, c: 3, mor: 3 } },
+        { weight: 30, text: "Vous passez vos soirées à traduire : c'est épuisant, mais le lien est fort.", fx: { team: 7, form: -3, c: 2 } },
+      ] },
+      { label: "Le présenter au groupe et le laisser s'intégrer seul", outcomes: [
+        { weight: 60, text: "Quelques blagues, un repas collectif : il trouve sa place sans vous.", fx: { team: 6, c: 2 } },
+        { weight: 40, text: "Il se sent un peu abandonné, et le vestiaire met plus de temps à l'adopter.", fx: { team: 2 } },
+      ] },
+      { label: "Lui proposer un échange : il vous apprend sa langue", hint: "Amitié", outcomes: [
+        { weight: 70, text: "Vous progressez tous les deux, et une vraie amitié est née.", fx: { m: 3, team: 7, mor: 4 } },
+        { weight: 30, text: "Les cours tournent court faute de temps, mais l'intention a beaucoup plu.", fx: { team: 3, mor: 2 } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_lang_polyglot", cat: "Médias", icon: "🌍", w: 9,
+    cond: { aMin: 22, minLangs: 4, minRep: 30 },
+    text: "Votre talent pour les langues ne passe plus inaperçu : une télévision étrangère vous propose de répondre à ses questions dans sa langue, en direct.",
+    options: [
+      { label: "Accepter l'interview", hint: "Coup de projecteur", outcomes: [
+        { weight: 65, text: "Vos réponses font le tour des réseaux : le public découvre un joueur qui sort du lot.", fx: { rep: 6, c: 4, mor: 4 } },
+        { weight: 35, text: "Quelques mots de travers, un buzz moqueur… mais la sympathie l'emporte.", fx: { rep: 2, c: 2, mor: -2 } },
+      ] },
+      { label: "Proposer des cours de langues à vos coéquipiers", outcomes: [
+        { weight: 60, text: "Le vestiaire se prend au jeu : les repas d'avant-match se font en trois langues.", fx: { team: 8, coach: 3, mor: 3 } },
+        { weight: 40, text: "Assiduité très moyenne, mais l'ambiance n'a jamais été aussi bonne.", fx: { team: 5, mor: 2 } },
+      ] },
+      { label: "Décliner : rester concentré sur le terrain", outcomes: [
+        { weight: 70, text: "Le coach apprécie votre sérieux, et votre forme s'en ressent.", fx: { m: 3, form: 3, coach: 2 } },
+        { weight: 30, text: "L'occasion passe, personne ne s'en souviendra. Vous, si.", fx: { rep: -1, m: 1 } },
+      ] },
+    ],
+  },
+  // ══════════════ PERSONNAGES QUI REVIENNENT (v10.95) : le mentor et l'agent ══════════════
+  // {mentor} et {agent} : des noms fixes pour toute la carrière (cf. engine/bonds.ts). Les drapeaux
+  // mentor_close / mentor_distant / mentor_rival disent où en est la relation avec le mentor, et les
+  // suites sont programmées avec fx.sched. L'agent prolonge ev_agent_choice (big_agent / local_agent).
+  {
+    id: "ev_mentor_meet", cat: "Vestiaire", icon: "🧓", w: 11,
+    cond: { aMin: 17, aMax: 23 },
+    text: "{mentor}, le capitaine, vieux routier du vestiaire, vous retient après l'entraînement : « Tu as du talent. Je peux t'éviter les erreurs que j'ai faites, si tu acceptes de m'écouter. »",
+    options: [
+      { label: "Accepter sa protection", hint: "Un guide", outcomes: [
+        { weight: 70, text: "{mentor} devient votre repère : conseils sur le terrain, sur l'hygiène de vie, sur tout le reste. Vous grandissez vite.", fx: { m: 4, t: 2, dis: 4, team: 4, flag: "mentor_close", sched: { id: "ev_mentor_advice", inYears: 2 } } },
+        { weight: 30, text: "{mentor} est exigeant, parfois dur. Mais chaque reproche tombe juste, et vous apprenez.", fx: { m: 5, p: 1, form: -2, flag: "mentor_close", sched: { id: "ev_mentor_advice", inYears: 2 } } },
+      ] },
+      { label: "Le remercier, mais tracer votre route seul", outcomes: [
+        { weight: 60, text: "Il sourit : « Tu feras tes propres erreurs. » Vous avancez sans filet, mais libre.", fx: { m: 3, c: 2, flag: "mentor_distant", sched: { id: "ev_mentor_advice", inYears: 3 } } },
+        { weight: 40, text: "Il hoche la tête sans rancune. Quelques mois plus tard, vous regrettez parfois de ne pas l'avoir écouté.", fx: { m: 2, mor: -2, flag: "mentor_distant", sched: { id: "ev_mentor_advice", inYears: 3 } } },
+      ] },
+      { label: "Lui répondre que vous n'avez pas besoin de tuteur", hint: "Provocation", outcomes: [
+        { weight: 50, text: "Vous lui prenez sa place dans le onze. {mentor} ne vous adresse plus la parole de la saison.", fx: { form: 3, rep: 2, team: -6, flag: "mentor_rival", sched: { id: "ev_mentor_advice", inYears: 2 } } },
+        { weight: 50, text: "Le vestiaire prend son parti. L'ambiance se refroidit autour de vous.", fx: { team: -8, coach: -3, mor: -4, flag: "mentor_rival", sched: { id: "ev_mentor_advice", inYears: 2 } } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_mentor_advice", cat: "Vestiaire", icon: "🧓", w: 1, scheduledOnly: true,
+    text: "Vous recroisez {mentor}, au moment où votre carrière hésite entre deux routes. Il a un avis sur la question, forcément.",
+    options: [
+      { label: "L'écouter de bout en bout, comme avant", cond: { flag: "mentor_close" }, outcomes: [
+        { weight: 75, text: "Son conseil est juste : un cap clair, une saison d'avance sur les autres.", fx: { m: 4, rep: 3, mor: 5, flag: "mentor_trusted", sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+        { weight: 25, text: "Pour une fois, {mentor} se trompe. Mais le geste vous lie à vie.", fx: { mor: 3, team: 2, c: 2, flag: "mentor_trusted", sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+      ] },
+      { label: "Lui demander franchement son avis", cond: { notFlag: "mentor_rival" }, outcomes: [
+        { weight: 60, text: "Il parle sans filtre. C'est dur à entendre, et très utile.", fx: { m: 3, mor: 2, sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+        { weight: 40, text: "Ses conseils sentent un peu la naphtaline, mais vous avez eu raison de demander.", fx: { m: 1, mor: 2, sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+      ] },
+      { label: "Enterrer la hache de guerre", cond: { flag: "mentor_rival" }, outcomes: [
+        { weight: 60, text: "Vous vous serrez la main. Il avait raison sur beaucoup de choses, et le dit sans triomphe.", fx: { team: 5, mor: 6, c: 3, clearFlag: "mentor_rival", flag: "mentor_peace", sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+        { weight: 40, text: "{mentor} reste glacial : la rancune est tenace. Le geste, lui, est remarqué par tout le vestiaire.", fx: { mor: -2, team: 3, rep: 1, sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+      ] },
+      { label: "Faire à votre manière", hint: "Sans filet", outcomes: [
+        { weight: 55, text: "Vous tranchez seul, et vous avez le nez fin : la décision se révèle excellente.", fx: { m: 3, c: 2, mor: 3, sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+        { weight: 45, text: "Mauvais choix. Vous apprenez, à vos dépens, ce que {mentor} essayait de vous éviter.", fx: { m: 2, mor: -4, form: -3, sched: { id: "ev_mentor_legacy", inYears: 4 } } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_mentor_legacy", cat: "Hommage", icon: "🎗️", w: 1, scheduledOnly: true,
+    text: "{mentor} raccroche enfin les crampons. Le club organise un hommage, et on vous demande de prendre la parole devant le stade.",
+    options: [
+      { label: "Un discours du cœur", hint: "Émotion", outcomes: [
+        { weight: 70, text: "Votre voix tremble, le stade se lève. Ce que vous lui devez, tout le monde l'a compris.", fx: { rep: 4, c: 4, mor: 8, team: 4 } },
+        { weight: 30, text: "Les mots se bousculent, vous perdez le fil. Le stade applaudit quand même, et {mentor} aussi, en riant.", fx: { c: 3, mor: 6, team: 3 } },
+      ] },
+      { label: "Une accolade, quelques mots", outcomes: [
+        { weight: 80, text: "Pas besoin de plus : il sait, vous savez. Une photo, une accolade, tout est dit.", fx: { mor: 5, team: 3, c: 1 } },
+        { weight: 20, text: "Le moment est un peu trop sobre pour le public, mais {mentor} vous serre fort.", fx: { mor: 4, team: 2 } },
+      ] },
+      { label: "Laisser la place aux anciens", outcomes: [
+        { weight: 60, text: "Vous restez dans l'ombre. Chacun son moment : celui-ci est le sien.", fx: { m: 2, team: 2 } },
+        { weight: 40, text: "On remarque votre absence au micro. Certains y voient de l'ingratitude.", fx: { rep: -2, team: -2, mor: -2 } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_agent_crossroads", cat: "Mercato", icon: "📑", w: 9,
+    cond: { aMin: 22, aMax: 30, minRep: 25 },
+    text: "Un dossier brûlant arrive sur la table : un club d'un cran supérieur vous veut, mais il faut décider vite, et négocier chaque ligne du contrat.",
+    options: [
+      { label: "Laisser {agent} mener la négociation", cond: { flag: "big_agent" }, outcomes: [
+        { weight: 65, text: "{agent} arrache les meilleures conditions : tout le monde y gagne, lui le premier.", fx: { rep: 3, mor: 4, transfer: { d: 1 } } },
+        { weight: 35, text: "Il pousse un peu trop fort : l'affaire se complique, mais une porte reste ouverte.", fx: { mor: -2, money: -0.05, transfer: { d: 0 } } },
+      ] },
+      { label: "Vous appuyer sur votre conseiller de confiance", cond: { flag: "local_agent" }, outcomes: [
+        { weight: 55, text: "Il vous évite un piège : vous signez plus tranquillement, et en connaissance de cause.", fx: { m: 3, mor: 4, transfer: { d: 1 } } },
+        { weight: 45, text: "Il est dépassé par les enjeux, mais votre bon sens fait le travail.", fx: { m: 2, mor: -1, transfer: { d: 0 } } },
+      ] },
+      { label: "Négocier vous-même, sans intermédiaire", outcomes: [
+        { weight: 55, text: "Chaque clause relue trois fois : vous obtenez ce que vous voulez, sans intermédiaire.", fx: { m: 3, c: 2, rep: 2, transfer: { d: 1 } } },
+        { weight: 45, text: "Les clubs sentent l'absence d'agent et durcissent le ton. Vous cédez sur un point.", fx: { m: 2, mor: -2, transfer: { d: 0 } } },
+      ] },
+      { label: "Demander un second avis", outcomes: [
+        { weight: 70, text: "Un regard neuf confirme l'essentiel et corrige un détail précieux.", fx: { m: 2, mor: 2 } },
+        { weight: 30, text: "Le temps passe : le club se tourne vers un autre joueur.", fx: { mor: -3 } },
+      ] },
+      { label: "Refuser : rien ne presse", outcomes: [
+        { weight: 60, text: "Vous gardez la tête froide. L'occasion repasse peut-être un jour.", fx: { m: 3, coach: 2, form: 2 } },
+        { weight: 40, text: "L'occasion ne se représentera pas. Vous y repenserez longtemps.", fx: { mor: -4, rep: -1 } },
+      ] },
+    ],
+  },
+  // ══════════════ COURS DE LANGUE (v10.96) — à la fin : l'ordre du tableau fixe le tirage ══════════════
+  {
+    id: "ev_lang_tandem", cat: "Vestiaire", icon: "🗣️", w: 10,
+    cond: { aMin: 16, aMax: 38, abroad: true, foreignLang: true },
+    text: "Un coéquipier local remarque vos difficultés et propose un échange : lui, il veut progresser dans votre langue ; vous, dans la sienne. Deux fois par semaine, vos soirées se partagent entre les deux.",
+    options: [
+      { label: "Accepter le tandem, sérieusement", hint: "Régulier", outcomes: [
+        { weight: 65, text: "En quelques mois, vos conversations du vestiaire passent de part et d'autre sans accroc.", fx: { lang: 30, team: 6, mor: 3 } },
+        { weight: 35, text: "Vos soirées raccourcissent vite : les progrès sont lents, mais le lien reste.", fx: { lang: 18, team: 4 } },
+      ] },
+      { label: "Un verre par semaine, on verra bien", hint: "Léger", outcomes: [
+        { weight: 60, text: "L'ambiance est bonne, les progrès tranquilles. Chacun avance à son rythme.", fx: { lang: 15, team: 4, mor: 2 } },
+        { weight: 40, text: "Les semaines filent, le verre aussi : à peine quelques mots de plus.", fx: { lang: 8, team: 2, mor: -1 } },
+      ] },
+      { label: "Refuser : le terrain d'abord", outcomes: [
+        { weight: 55, text: "Vous vous concentrez sur vos matchs. Le coéquipier hausse les épaules, sans rancune.", fx: { form: 3, m: 1, team: -1 } },
+        { weight: 45, text: "Il le prend mal : vos salutations se refroidissent dans le vestiaire.", fx: { lang: 2, team: -4, coach: -2 } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_lang_app", cat: "Vie perso", icon: "📱", w: 9,
+    cond: { aMin: 16, aMax: 30, abroad: true, foreignLang: true },
+    text: "Le soir, dans votre canapé, une application vous propose quinze minutes de la langue du pays. Le coach jure que « ceux qui la parlent jouent mieux » — et le classement du vestiaire affiche déjà vos progrès.",
+    options: [
+      { label: "Tous les soirs, sans faute", hint: "Discipline", outcomes: [
+        { weight: 70, text: "La série devient un rituel : en trois mois, vous tenez une petite conversation.", fx: { lang: 28, dis: 3, mor: 2 } },
+        { weight: 30, text: "Certaines nuits, l'écran gagne contre le sommeil. Vous apprenez quand même.", fx: { lang: 20, form: -3, mor: -2 } },
+      ] },
+      { label: "Quand vous avez le temps", outcomes: [
+        { weight: 65, text: "Des progrès honnêtes, sans pression : les bases tiennent.", fx: { lang: 16, mor: 1 } },
+        { weight: 35, text: "Toujours « plus tard » : la série s'effrite, les mots restent.", fx: { lang: 8, mor: -1 } },
+      ] },
+      { label: "Désinstaller l'application", hint: "Le foot d'abord", outcomes: [
+        { weight: 60, text: "Vous dormez mieux et vous vous entraînez mieux. La barrière de la langue, elle, reste.", fx: { form: 3, lang: 0, team: -2 } },
+        { weight: 40, text: "Un coéquipier se moque gentiment de votre accent de l'an dernier. Ça pique.", fx: { lang: 0, mor: -3, team: -3 } },
+      ] },
+    ],
+  },
+  {
+    id: "ev_lang_intensive", cat: "Vie perso", icon: "🎓", w: 8,
+    cond: { aMin: 18, aMax: 34, abroad: true, foreignLang: true, minRep: 10 },
+    text: "Pendant la trêve hivernale, le club organise un stage de langue intensif pour les étrangers : quinze jours, cours le matin, immersion l'après-midi. C'est payant, et ça tombe en plein milieu de votre préparation.",
+    options: [
+      { label: "Partir au stage, même si c'est cher", hint: "Investissement", outcomes: [
+        { weight: 70, text: "Quinze jours plus tard, vous négociez votre goûter en pleine confiance. Le vestiaire applaudit.", fx: { lang: 40, money: -0.3, team: 5, mor: 3 } },
+        { weight: 30, text: "Le stage a été efficace, mais vos jambes manquent de fraîcheur au retour.", fx: { lang: 32, money: -0.3, form: -5 } },
+      ] },
+      { label: "N'y aller qu'à mi-temps", outcomes: [
+        { weight: 60, text: "Une semaine de cours et une semaine de préparation : le compromis tient la route.", fx: { lang: 22, money: -0.15, form: -2 } },
+        { weight: 45, text: "Vous repartez avant la fin, un peu frustré, un peu soulagé.", fx: { lang: 15, money: -0.15, mor: -1 } },
+      ] },
+      { label: "Rester et préparer la saison", outcomes: [
+        { weight: 65, text: "Votre préparation est optimale. La langue attendra l'été prochain.", fx: { form: 5, p: 1, lang: 4 } },
+        { weight: 35, text: "Vos coéquipiers, eux, ont progressé : les consignes vous échappent encore un peu.", fx: { form: 3, lang: 2, team: -3, coach: -2 } },
+      ] },
+    ],
+  },
 ];
 
 /* ============================================================
@@ -5903,7 +6109,7 @@ export const MICRO_EVENTS = [
   { id: "mi_bad_tackle", aMin: 16, aMax: 34, w: 2, text: "Un tacle assassin vous envoie de longues semaines à l'infirmerie.", fx: { inj: 12, p: -4, mor: -4, flag: "big_injury" } },
   { id: "mi_derby_win", aMin: 18, aMax: 35, w: 5, text: "Un derby remporté avec la manière : le public est conquis.", fx: { rep: 3, mor: 3 } },
   { id: "mi_transfer_rumor", aMin: 20, aMax: 33, w: 6, text: "Une folle rumeur de transfert agite les réseaux sans lendemain.", fx: { rep: 2, mor: -1 } },
-  { id: "mi_language", aMin: 18, aMax: 30, w: 4, foreignLang: true, text: "Vos progrès dans la langue locale font fondre les supporters.", fx: { c: 2, mor: 2 } },
+  { id: "mi_language", aMin: 18, aMax: 30, w: 4, foreignLang: true, text: "Vos progrès dans la langue locale font fondre les supporters.", fx: { c: 2, mor: 2, lang: 12 } },
   { id: "mi_nutritionist", aMin: 20, aMax: 34, w: 5, text: "Un nouveau protocole nutritionnel dope votre condition.", fx: { p: 3, form: 2 } },
   { id: "mi_confidence_dip", aMin: 18, aMax: 35, w: 6, text: "Une période de doute vous fait jouer petit bras.", fx: { form: -3, m: -1 } },
   { id: "mi_wonder_goal", aMin: 17, aMax: 35, w: 5, pos: ["att", "mil", "def"], text: "Un but venu d'ailleurs entre directement au panthéon du club.", fx: { rep: 4, mor: 3 } },

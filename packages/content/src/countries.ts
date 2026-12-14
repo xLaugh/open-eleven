@@ -236,30 +236,53 @@ export const COUNTRIES: Country[] = [
 ];
 
 // --- Langues ---------------------------------------------------------------
-// Langue principale par pays, pour les événements d'intégration/langue à
-// l'étranger. Un pays ABSENT de cette table parle "sa propre langue" (unique) :
-// s'y expatrier compte alors toujours comme un dépaysement linguistique. Seuls
-// les groupes multi-pays sont listés — ainsi un Argentin qui signe en Espagne
-// (tous deux "es") ne subit AUCUN choc de langue.
-export const COUNTRY_LANG: Dict<string> = {
-  // Espagnol
-  es: "es", ar: "es", mx: "es", uy: "es", cl: "es", co: "es", ve: "es", ec: "es", py: "es", sv: "es",
-  // Portugais
-  pt: "pt", br: "pt", ao: "pt",
-  // Anglais
-  en: "en", us: "en", sco: "en", nir: "en", wal: "en", ie: "en", ng: "en", za: "en", ca: "en", au: "en", nz: "en", pg: "en",
-  // Français
-  fr: "fr", be: "fr", ci: "fr", sn: "fr", cm: "fr", cd: "fr", gn: "fr", bj: "fr", mg: "fr",
-  // Allemand
-  de: "de", at: "de", ch: "de",
-  // Arabe
-  dz: "ar", ma: "ar", tn: "ar", eg: "ar", sa: "ar", qa: "ar",
-  // Territoires hors FIFA, et les deux États dont ils dépendent (danois,
-  // swahili) : sans ça, un aller-retour Groenland↔Danemark passerait pour un
-  // dépaysement linguistique.
-  gl: "da", dk: "da",
-  gp: "fr", mq: "fr", gf: "fr", mf: "fr", re: "fr",
-  sx: "nl", bq: "nl",
-  zan: "sw", tz: "sw",
-  mp: "en", nu: "en",
+// Les langues du jeu : celle qu'on parle en grandissant, celles qu'on apprend en
+// jouant à l'étranger (cf. engine/languages.ts). L'identifiant est un code de
+// langue, pas un pays : le Brésil et le Portugal parlent « pt », l'Argentine et
+// l'Espagne « es ». Le nom est celui qu'on affiche, sans article.
+export const LANGUAGES: Dict<{ name: string }> = {
+  fr: { name: "français" }, en: { name: "anglais" }, es: { name: "espagnol" }, pt: { name: "portugais" },
+  de: { name: "allemand" }, it: { name: "italien" }, nl: { name: "néerlandais" }, ar: { name: "arabe" },
+  ru: { name: "russe" }, tr: { name: "turc" }, el: { name: "grec" }, pl: { name: "polonais" },
+  cs: { name: "tchèque" }, sk: { name: "slovaque" }, hu: { name: "hongrois" }, ro: { name: "roumain" },
+  bg: { name: "bulgare" }, sh: { name: "serbo-croate" }, sl: { name: "slovène" }, sq: { name: "albanais" },
+  mk: { name: "macédonien" }, uk: { name: "ukrainien" }, lv: { name: "letton" }, lt: { name: "lituanien" },
+  et: { name: "estonien" }, fi: { name: "finnois" }, sv: { name: "suédois" }, no: { name: "norvégien" },
+  da: { name: "danois" }, is: { name: "islandais" }, hy: { name: "arménien" }, az: { name: "azéri" },
+  ka: { name: "géorgien" }, mt: { name: "maltais" }, ca: { name: "catalan" }, fa: { name: "persan" },
+  ur: { name: "ourdou" }, hi: { name: "hindi" }, bn: { name: "bengali" }, si: { name: "cingalais" },
+  ne: { name: "népalais" }, dv: { name: "maldivien" }, dz: { name: "dzongkha" }, th: { name: "thaï" },
+  vi: { name: "vietnamien" }, km: { name: "khmer" }, lo: { name: "lao" }, my: { name: "birman" },
+  ms: { name: "malais" }, id: { name: "indonésien" }, fil: { name: "tagalog" }, zh: { name: "chinois" },
+  ja: { name: "japonais" }, ko: { name: "coréen" }, mn: { name: "mongol" }, uz: { name: "ouzbek" },
+  tk: { name: "turkmène" }, sw: { name: "swahili" }, so: { name: "somali" }, am: { name: "amharique" },
+  ti: { name: "tigrigna" }, rw: { name: "kinyarwanda" }, rn: { name: "kirundi" },
 };
+
+// Langue principale de chaque pays (clés : identifiants de COUNTRIES). Écrite par
+// langue, plus lisible que pays par pays ; un test vérifie qu'aucun pays n'y manque.
+const LANG_GROUPS: Dict<string> = {
+  fr: "fr be ci sn cm cd gn bj mg gp mq gf mf re lu ht ne td ml bf tg ga cg cf nc pf km mu",
+  en: "en us sco nir wal ie ng za ca au nz pg mp nu gi ky ms ai tc bm bb bs gd ag lc vc kn dm vg vi bz jm gy tt gu fj ws to ck sb vu ki tv asa sg sz ls zw zm mw bw na lr sl gm gh ug ss sc",
+  es: "es ar mx uy cl co ve ec py sv gt hn ni cr pa pe bo cu do pr gq",
+  pt: "pt br ao mz gw cv st tl",
+  de: "de at ch li",
+  it: "it sm",
+  nl: "nl sr cw aw sx bq",
+  ar: "dz ma tn eg sa qa ly sd mr ae kw bh om jo iq sy ye lb ps dj",
+  ru: "ru by kz kg",
+  tr: "tr", el: "gr cy", pl: "pl", cs: "cz", sk: "sk", hu: "hu", ro: "ro md", bg: "bg",
+  sh: "rs hr ba me", sl: "si", sq: "al xk", mk: "mk", uk: "ua", lv: "lv", lt: "lt", et: "ee",
+  fi: "fi", sv: "se", no: "no", da: "dk gl fo", is: "is", hy: "am", az: "az", ka: "ge", mt: "mt", ca: "ad",
+  fa: "ir afg tj", ur: "pk", hi: "in", bn: "bd", si: "lk", ne: "np", dv: "mv", dz: "bt",
+  th: "th", vi: "vn", km: "kh", lo: "la", my: "mm", ms: "my bn", id: "id", fil: "ph",
+  zh: "cn tw hk mo", ja: "jp", ko: "kr kp", mn: "mn", uz: "uz", tk: "tm",
+  sw: "tz zan ke", so: "so", am: "et", ti: "er", rw: "rw", rn: "bi",
+};
+
+// Langue principale par pays, pour les événements d'intégration et pour la langue qu'on
+// apprend en jouant à l'étranger. Un Argentin qui signe en Espagne (tous deux « es »)
+// ne subit aucun choc de langue ; un Groenlandais au Danemark non plus (« da »).
+export const COUNTRY_LANG: Dict<string> = Object.fromEntries(
+  Object.entries(LANG_GROUPS).flatMap(([lang, ids]) => ids.split(" ").map((id) => [id, lang])),
+);

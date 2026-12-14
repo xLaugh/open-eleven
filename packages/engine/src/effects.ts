@@ -8,6 +8,7 @@ import { tx } from "./text";
 import { applyInjury } from "./injuries";
 import { divShort, visibilityOf, shiftClubLevel } from "./clubs";
 import { hasTrait } from "./player";
+import { addLang, langName, langOf } from "./languages";
 import type { CareerState, Chip, Fx } from "./types";
 import { ARCHETYPES, AWARDS, COMPETITIONS, ROLES, TRAITS } from "@open-eleven/content";
 
@@ -101,6 +102,12 @@ export function applyFx(s: CareerState, fx: Fx) {
     if (d > 0 && hasTrait(s, "mercenary")) d *= 1.2;
     s.money = Math.max(0, s.money + d);
     chips.push({ label: `${d > 0 ? "+" : "−"}${fmtMoney(Math.abs(d))}`, kind: d > 0 ? "money" : "bad" });
+  }
+  // Points de langue : dans la langue du pays où l'on joue (cours, immersion, coéquipier).
+  if (fx.lang) {
+    const id = langOf(s.club.countryId);
+    const got = addLang(s, id, fx.lang);
+    if (got) chips.push({ label: tx(s, "chipLang", { lang: langName(id), n: got }), kind: "good" });
   }
   if (fx.salaryMult) {
     s.contract.salary = Math.round(s.contract.salary * fx.salaryMult * 100) / 100;

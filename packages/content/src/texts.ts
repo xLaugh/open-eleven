@@ -175,6 +175,14 @@ export const ENGINE_TEXT: Record<string, string> = {
   academyAbroad: "Centre étranger — un cran au-dessus, mais loin des vôtres dès 16 ans : le mal du pays vous attend",
   youngExile: "Parti à l'étranger à 16 ans : les premiers mois loin des siens sont rudes.",
 
+  // --- Langues (cf. engine/languages.ts) ---
+  chipLang: "🗣️ +{n} en {lang}",
+  langLearning: "🗣️ La barrière de la langue pèse encore : {lang}, {level} %. Vous progressez.",
+  langFluent: "🗣️ Vous vous exprimez désormais couramment en {lang} : le vestiaire vous adopte.",
+  langFluentHist: "Vous parlez couramment {lang} : plus besoin d'interprète, ni dans le vestiaire ni devant les micros.",
+  langAtEase: "🗣️ Vous parlez {lang} : même loin de chez vous, vous vous sentez à l'aise dans le vestiaire.",
+  langPolyglot: "Quatre langues couramment, et l'oreille pour les suivantes : on vous surnomme le polyglotte du vestiaire.",
+
   // --- Coupe du Monde & Jeux Olympiques (intitulés de phase) ---
   wcInFinal: "En finale !",
   thirdPlaceLabel: "3ᵉ place",

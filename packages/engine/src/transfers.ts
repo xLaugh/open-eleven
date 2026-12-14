@@ -42,7 +42,9 @@ export function salaryFor(s: CareerState, club: Club) {
   // paliers (un club ne prolonge plus un trentenaire au même tarif qu'à 27 ans).
   const ageSal = s.age <= 30 ? 1 : s.age <= 33 ? 0.82 : s.age <= 36 ? 0.6 : s.age <= 39 ? 0.42 : 0.3;
   const base = levelBase * (country ? country.salaryMult : 1) * ageSal;
-  return Math.max(0.02, Math.round(base * (0.4 + ovr(s) / 90 + s.rep / 160) * rand(0.85, 1.25) * 100) / 100);
+  // Un agent de poids (« big_agent », cf. ev_agent_choice) négocie mieux : salaires proposés un peu plus hauts.
+  const agentMult = s.flags.big_agent ? 1.06 : 1;
+  return Math.max(0.02, Math.round(base * agentMult * (0.4 + ovr(s) / 90 + s.rep / 160) * rand(0.85, 1.25) * 100) / 100);
 }
 
 export function buildOffer(s: CareerState, club: Club) {

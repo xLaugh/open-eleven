@@ -10,18 +10,12 @@ import { offersFor, applyTransfer } from "./transfers";
 import { countryOf, clubHomeOf, lvlOf } from "./clubs";
 import { ovr, hasTrait } from "./player";
 import type { CareerState, Club, EventOption, Fx, GameEvent } from "./types";
-import { CLUBS, COUNTRY_LANG, EVENTS } from "@open-eleven/content";
+import { langOf, foreignLangFor, spokenLangs } from "./languages";
+import { CLUBS, EVENTS } from "@open-eleven/content";
 
 // --- Sélection d'événement --------------------------------------------
-// Langue principale d'un pays (COUNTRY_LANG) ; un pays non listé parle sa
-// langue propre (son id), donc étrangère à toutes les autres.
-export function langOf(countryId: string) {
-  return (typeof COUNTRY_LANG !== "undefined" && COUNTRY_LANG[countryId]) || countryId;
-}
-// Vrai si le pays du club actuel ne parle PAS la langue natale du joueur.
-export function foreignLangFor(s: CareerState) {
-  return langOf(s.club.countryId) !== langOf(s.nationality.homeCountryId);
-}
+// Les langues vivent dans languages.ts ; on les réexporte pour ceux qui les cherchaient ici.
+export { langOf, foreignLangFor };
 
 function offersNatCall(ev: GameEvent) {
   return (ev.options || []).some((o: any) => (o.outcomes || []).some((x: any) => x.fx && x.fx.natCall));
@@ -82,6 +76,8 @@ export function eventEligible(s: CareerState, ev: GameEvent) {
   // Événements de choc linguistique : n'ont de sens que si le pays du club
   // parle une autre langue que la langue natale (un Argentin en Espagne, non).
   if (c.foreignLang === true && !foreignLangFor(s)) return false;
+  // minLangs : au moins n langues parlées couramment (la maternelle compte).
+  if (c.minLangs != null && spokenLangs(s).length < c.minLangs) return false;
   if (c.exoticClub === false && (countryOf(s.club.countryId) || {}).gulf) return false; // déjà au Golfe → pas d'offre "or du désert"
   // Continent d'origine du joueur (nationalité) : événements de sélection
   // propres à un continent, ex. la Coupe d'Afrique (homeContinent: "af").
