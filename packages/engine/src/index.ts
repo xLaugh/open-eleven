@@ -10,7 +10,7 @@ import { generateName, newCareer } from "./career";
 import { dualNatOf, dualPartnersOf } from "./nationality";
 import { renderText } from "./text";
 import { applyFx } from "./effects";
-import { eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf } from "./events";
+import { eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf, secondEventThisSeason, pickSecondEvent } from "./events";
 import { keyMomentFor, keyMomentSuccess, playKeyMoment } from "./moments";
 import { isWorldCupYear, bestNatRuns, natRunsOfYear,playWorldCup, resolveWcFinal, isContinentalYear, playContinental, isNationsLeagueYear, playNationsLeague, isOlympicYear, playOlympics, isArabCupYear, playArabCup, regionalGamesOf, playRegionalGames } from "./international";
 import { playingTimeFactor, roleForClub, roleOf } from "./role";
@@ -42,6 +42,7 @@ export const Engine = {
   fmtMoney, rollPotential, potStars, prodigyChance, pickTrajectory, academyOffers,
   generateName, newCareer, ovr, hasTrait, renderText, applyFx,
   eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf,
+  secondEventThisSeason, pickSecondEvent,
   keyMomentFor, keyMomentSuccess, playKeyMoment, isWorldCupYear,
   bestNatRuns, // meilleur parcours par compétition de sélection (fiche finale)
   natRunsOfYear, // tournois de sélection d'une année (historique saison par saison)

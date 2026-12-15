@@ -1,1685 +1,1685 @@
 {
- "engineVersion": "10.96",
+ "engineVersion": "10.97",
  "cases": [
   {
    "mode": "daily",
    "key": "2027-02-06",
-   "print": "6a7c805b7e99c06789f71fda",
-   "score": 171,
+   "print": "99a8f4cd2d3fa65ef264473b",
+   "score": 156,
    "seasons": 23
   },
   {
    "mode": "daily",
    "key": "2028-03-11",
-   "print": "951e79e4d0442283d41b5417",
-   "score": 131,
-   "seasons": 35
+   "print": "f9e920b2b59ec3aa99845923",
+   "score": 167,
+   "seasons": 25
   },
   {
    "mode": "duel",
    "key": 24757,
-   "print": "8d9746061dedca12d976bd49",
-   "score": 182,
-   "seasons": 23
+   "print": "87b7043d1eb00491708da21f",
+   "score": 187,
+   "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2030-05-21",
-   "print": "e600126ca6542c2f2c3d10a9",
-   "score": 166,
+   "print": "adf47533ada07d8b076acf59",
+   "score": 183,
    "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2031-06-26",
-   "print": "3c084474b8e6da80e83a0ff4",
-   "score": 155,
+   "print": "d7fd8257e227440c8545e01f",
+   "score": 168,
    "seasons": 26
   },
   {
    "mode": "duel",
    "key": 48514,
-   "print": "78e4a0d7aa8a1c2ac520d78a",
+   "print": "44514d322bebd77afa18c409",
    "score": 194,
-   "seasons": 24
+   "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2027-08-08",
-   "print": "3ef36f50586d49380c3da2c7",
-   "score": 155,
-   "seasons": 34
+   "print": "e7f48d7f3f984acce8e5ad90",
+   "score": 166,
+   "seasons": 33
   },
   {
    "mode": "daily",
    "key": "2028-09-13",
-   "print": "866b80f6f2f151ac252da982",
-   "score": 120,
-   "seasons": 25
+   "print": "550810e9140953f6db0f7182",
+   "score": 104,
+   "seasons": 24
   },
   {
    "mode": "duel",
    "key": 72271,
-   "print": "aabd09ccecd9cfcc1eeee730",
-   "score": 168,
-   "seasons": 20
+   "print": "1d23f1472fcdd266f2eb8f04",
+   "score": 185,
+   "seasons": 23
   },
   {
    "mode": "daily",
    "key": "2030-11-23",
-   "print": "8f375039939f536edd5f87a6",
-   "score": 152,
-   "seasons": 29
+   "print": "16ae18a9da218f81dbb2f6c2",
+   "score": 199,
+   "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2031-12-28",
-   "print": "3f1846ed06dc13264d0df136",
-   "score": 166,
-   "seasons": 27
+   "print": "ca9821c9f67aef22e655b9c7",
+   "score": 214,
+   "seasons": 31
   },
   {
    "mode": "duel",
    "key": 96028,
-   "print": "16218136ca0cd19619c0cdde",
-   "score": 202,
+   "print": "befe6eb5848515afc8189144",
+   "score": 145,
    "seasons": 29
   },
   {
    "mode": "daily",
    "key": "2027-02-10",
-   "print": "db81a24a978b4500e45af6fc",
-   "score": 94,
-   "seasons": 23
+   "print": "9422c21e43f55c6d6bb1fa2a",
+   "score": 164,
+   "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2028-03-15",
-   "print": "2b8d6ee6f9eedf46a815c6b4",
-   "score": 207,
+   "print": "fa815d7b625eb37e6cec7562",
+   "score": 212,
    "seasons": 24
   },
   {
    "mode": "duel",
    "key": 119785,
-   "print": "f6855bde170b2a07c32c9a93",
-   "score": 313,
-   "seasons": 27
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-25",
-   "print": "4e502847164f2faea34f3614",
-   "score": 143,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-02",
-   "print": "bd7e788e51db2f51847e17f1",
-   "score": 127,
-   "seasons": 34
-  },
-  {
-   "mode": "duel",
-   "key": 143542,
-   "print": "1dd59011721d4c1af6b9e688",
-   "score": 145,
+   "print": "16cef49d1530789ad359c8bd",
+   "score": 184,
    "seasons": 22
   },
   {
    "mode": "daily",
+   "key": "2030-05-25",
+   "print": "a269a1735fb4f53ac54fc01b",
+   "score": 161,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-02",
+   "print": "c94a5580110c2896e509b547",
+   "score": 201,
+   "seasons": 31
+  },
+  {
+   "mode": "duel",
+   "key": 143542,
+   "print": "b98ba973e62994a297c76fb7",
+   "score": 173,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
    "key": "2027-08-12",
-   "print": "22b8ad842541fe91a19316ec",
-   "score": 127,
-   "seasons": 26
+   "print": "af5166d59013293a45d6d88a",
+   "score": 90,
+   "seasons": 22
   },
   {
    "mode": "daily",
    "key": "2028-09-17",
-   "print": "de937fa08a803f2bf7d97bd7",
-   "score": 133,
+   "print": "c4007e28b5bc34b50fdcb43a",
+   "score": 137,
    "seasons": 24
   },
   {
    "mode": "duel",
    "key": 167299,
-   "print": "c08ea03e4912c6cf0901ecdc",
-   "score": 133,
+   "print": "a49b001d345725a829deb9e1",
+   "score": 174,
    "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2030-11-27",
-   "print": "d832f0e7fb2c2cda5f7580f4",
-   "score": 171,
+   "print": "21397b9d69359ff83326df5f",
+   "score": 204,
    "seasons": 31
   },
   {
    "mode": "daily",
    "key": "2031-12-04",
-   "print": "10f7dcb35d4abdc8f7e616df",
-   "score": 182,
-   "seasons": 22
+   "print": "b3c55d8725748e25075ec3a1",
+   "score": 135,
+   "seasons": 21
   },
   {
    "mode": "duel",
    "key": 191056,
-   "print": "b26244563b7345e68055f3be",
-   "score": 234,
-   "seasons": 21
+   "print": "2f08b17f3c8bf1c6ab265961",
+   "score": 194,
+   "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2027-02-14",
-   "print": "db730dfd968b6a8deeea04bc",
-   "score": 114,
-   "seasons": 22
+   "print": "95420b15859a44d8c027e11b",
+   "score": 167,
+   "seasons": 20
   },
   {
    "mode": "daily",
    "key": "2028-03-19",
-   "print": "372860aa20eefaf3d9e2d8f7",
-   "score": 208,
-   "seasons": 24
+   "print": "dedaa157cda45a88b3c7b57a",
+   "score": 217,
+   "seasons": 21
   },
   {
    "mode": "duel",
    "key": 214813,
-   "print": "5f2db7c00093c8700431232b",
-   "score": 151,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-01",
-   "print": "52f12172335dd11a13522555",
-   "score": 231,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-06",
-   "print": "2deee855c5e9d93560df60be",
-   "score": 193,
-   "seasons": 22
-  },
-  {
-   "mode": "duel",
-   "key": 238570,
-   "print": "e0b8e6183c3b4a3ad85696c9",
-   "score": 114,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-16",
-   "print": "d92fd16a83681810a2d28b59",
-   "score": 151,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-21",
-   "print": "fb8e4a2fcc941ce803f4e56f",
-   "score": 141,
-   "seasons": 33
-  },
-  {
-   "mode": "duel",
-   "key": 262327,
-   "print": "8c53f1a592971a9cd9707b1f",
-   "score": 223,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-03",
-   "print": "c6aa4c8c827a16735adee394",
-   "score": 200,
-   "seasons": 21
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-08",
-   "print": "fbe9178c54a8d30d03e75f73",
-   "score": 123,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 286084,
-   "print": "4754765e27086ce7c3515aeb",
-   "score": 162,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-18",
-   "print": "644f0b1f0f7564be1101fa5e",
-   "score": 89,
-   "seasons": 30
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-23",
-   "print": "3aa0d572f062d70a068bad07",
-   "score": 147,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 309841,
-   "print": "0c5bacee7ced4023dab11226",
-   "score": 159,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-05",
-   "print": "992f49fda21c4cc67b62d19a",
-   "score": 181,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-10",
-   "print": "19cc324eec0cc839f4b71118",
-   "score": 165,
-   "seasons": 19
-  },
-  {
-   "mode": "duel",
-   "key": 333598,
-   "print": "674c2338442ac42fb943c0d2",
-   "score": 148,
-   "seasons": 35
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-20",
-   "print": "23bb592d6dbbd84bb12d782b",
-   "score": 131,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-25",
-   "print": "998f69501ff91ccf06f8a0e5",
-   "score": 160,
-   "seasons": 29
-  },
-  {
-   "mode": "duel",
-   "key": 357355,
-   "print": "b876738ddb161f010e3cae6f",
-   "score": 196,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-07",
-   "print": "25bf07bf13f76feb77d0d0de",
-   "score": 150,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-12",
-   "print": "b3cab6ba89d87431a1f4ce3c",
-   "score": 211,
-   "seasons": 34
-  },
-  {
-   "mode": "duel",
-   "key": 381112,
-   "print": "a6ac6632385955b80e4d1d7a",
-   "score": 96,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-22",
-   "print": "e78543855e3d9fde8d9b802d",
-   "score": 103,
-   "seasons": 20
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-27",
-   "print": "829ba281e17dc69e6abb9689",
-   "score": 269,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 404869,
-   "print": "05bd462e61df80b99f5ce297",
-   "score": 199,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-09",
-   "print": "5da4c34c562b50dbc80e9d91",
-   "score": 124,
-   "seasons": 35
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-14",
-   "print": "b57654a821e4ee7c36a392f4",
-   "score": 197,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 428626,
-   "print": "bde92b73f72698cd9cffb37a",
-   "score": 158,
-   "seasons": 20
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-24",
-   "print": "e84a5da21614636ff23e8f35",
-   "score": 138,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-01",
-   "print": "612057b59b88c60d1cde0027",
-   "score": 155,
-   "seasons": 26
-  },
-  {
-   "mode": "duel",
-   "key": 452383,
-   "print": "66978734ce3cfcd19d2528b0",
-   "score": 240,
-   "seasons": 34
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-11",
-   "print": "bd4740661d53f8063b7688e2",
-   "score": 211,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-16",
-   "print": "747da857bafe0b7e5978ee74",
-   "score": 154,
-   "seasons": 28
-  },
-  {
-   "mode": "duel",
-   "key": 476140,
-   "print": "970ee71d843fbbdcec9cc5ca",
-   "score": 144,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-26",
-   "print": "cdf38275241267656c7faed4",
-   "score": 158,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-03",
-   "print": "f042244fb286cc574540d746",
-   "score": 143,
-   "seasons": 33
-  },
-  {
-   "mode": "duel",
-   "key": 499897,
-   "print": "99b3c2319487a55a5f58bc8d",
-   "score": 120,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-13",
-   "print": "4f930c538271347a0d98bf4a",
-   "score": 163,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-18",
-   "print": "239ee95ccc24e2c69a138e4f",
-   "score": 171,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 523654,
-   "print": "f1a8b028d83da5a6fd66bafe",
-   "score": 160,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-28",
-   "print": "28d9361f01fb4754fbf8c000",
-   "score": 176,
-   "seasons": 29
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-05",
-   "print": "07d37833a4fd611171e85c0e",
-   "score": 229,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 547411,
-   "print": "e150a1f25a575cbe6adb499c",
-   "score": 206,
-   "seasons": 21
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-15",
-   "print": "710ac81aeba16d3cd52d9bf1",
-   "score": 126,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-20",
-   "print": "8bbc385c2da7baebb74fa483",
-   "score": 149,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 571168,
-   "print": "5024e07984861d0ee68450be",
-   "score": 132,
+   "print": "0458c74f4bc293062661393b",
+   "score": 133,
    "seasons": 32
   },
   {
    "mode": "daily",
-   "key": "2027-02-02",
-   "print": "9ca692b33067718d8d9c6788",
-   "score": 143,
+   "key": "2030-05-01",
+   "print": "8fea6e84b1afe666883cde78",
+   "score": 164,
+   "seasons": 20
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-06",
+   "print": "f8228cb28c126bd02a2b8520",
+   "score": 189,
    "seasons": 25
   },
   {
-   "mode": "daily",
-   "key": "2028-03-07",
-   "print": "569985abea11862e1a8d88df",
-   "score": 167,
-   "seasons": 24
-  },
-  {
    "mode": "duel",
-   "key": 594925,
-   "print": "a250071d0507c6e2355de3cb",
-   "score": 155,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-17",
-   "print": "925cf6a481b8d115ee8cf810",
-   "score": 150,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-22",
-   "print": "d8fa02e3d58f5f864c470ab2",
-   "score": 282,
-   "seasons": 35
-  },
-  {
-   "mode": "duel",
-   "key": 618682,
-   "print": "34c6b4f45f1ff7fc2df165d8",
-   "score": 184,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-04",
-   "print": "61480775afa94a7b5cfb90c8",
-   "score": 177,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-09",
-   "print": "f683b1bda5517c38755b3dfb",
-   "score": 152,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 642439,
-   "print": "c3c132cd5893d43dd607e9cc",
-   "score": 147,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-19",
-   "print": "6476626c1fcfe3af92a58eb6",
-   "score": 166,
-   "seasons": 31
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-24",
-   "print": "6807056896ece3fd6eaeb619",
-   "score": 157,
-   "seasons": 21
-  },
-  {
-   "mode": "duel",
-   "key": 666196,
-   "print": "51244658c38e64486c807805",
-   "score": 169,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-06",
-   "print": "ba5ddc7a56d48e2332867b2f",
-   "score": 119,
+   "key": 238570,
+   "print": "8464518c08b07871140c85c0",
+   "score": 104,
    "seasons": 21
   },
   {
    "mode": "daily",
-   "key": "2028-03-11",
-   "print": "29434b161cb03f02858f3649",
-   "score": 129,
-   "seasons": 27
-  },
-  {
-   "mode": "duel",
-   "key": 689953,
-   "print": "24b24c2331452587e9a5d2d3",
-   "score": 58,
-   "seasons": 2
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-21",
-   "print": "b20966162f18d42fa220c201",
-   "score": 146,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-26",
-   "print": "fd3f5d84a8cadaafdd5b6d66",
-   "score": 160,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 713710,
-   "print": "b63e0c58f330b5ef24fd1fc4",
-   "score": 197,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-08",
-   "print": "ed1435526f3abb8eb408e9b7",
+   "key": "2027-08-16",
+   "print": "d2f0d21b232a39b3cc19ef95",
    "score": 145,
    "seasons": 23
   },
   {
    "mode": "daily",
-   "key": "2028-09-13",
-   "print": "ee1563548fa64cd8fba44669",
-   "score": 137,
-   "seasons": 20
-  },
-  {
-   "mode": "duel",
-   "key": 737467,
-   "print": "bab3023e73b0507d14eb7cf8",
-   "score": 140,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-23",
-   "print": "f448a76170c3f211212e1200",
-   "score": 143,
-   "seasons": 19
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-28",
-   "print": "95bd9976d8567bd3619ec60c",
-   "score": 163,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 761224,
-   "print": "a79401ada51a77b30724a493",
-   "score": 189,
-   "seasons": 21
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-10",
-   "print": "5562ec66702d03d012771b12",
-   "score": 151,
-   "seasons": 30
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-15",
-   "print": "4f0e2a6a8d4cf7067ba45e2f",
-   "score": 170,
-   "seasons": 22
-  },
-  {
-   "mode": "duel",
-   "key": 784981,
-   "print": "7b2a2f242351d768014b3a25",
-   "score": 161,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-25",
-   "print": "2dd559d1a4264f63ab1c9492",
-   "score": 152,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-02",
-   "print": "6fd49ba5b628a430163ded01",
-   "score": 173,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 808738,
-   "print": "1cbd282bc300fd59db0b518b",
-   "score": 144,
-   "seasons": 35
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-12",
-   "print": "cdf43c905ae7509f4e8f3fec",
-   "score": 163,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-17",
-   "print": "43ba28b2ce9e4b12e1e94538",
-   "score": 138,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 832495,
-   "print": "80c5a4d9702f61d099c8554a",
-   "score": 147,
-   "seasons": 20
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-27",
-   "print": "b15f353054832b3423c12406",
-   "score": 153,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-04",
-   "print": "f2b281a34a2fbbc8d2629cda",
-   "score": 164,
-   "seasons": 35
-  },
-  {
-   "mode": "duel",
-   "key": 856252,
-   "print": "db8992108b08a187110546c7",
-   "score": 140,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-14",
-   "print": "cd771807272b25251ce67e3f",
-   "score": 120,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-19",
-   "print": "c41d5728e20b82449693304d",
-   "score": 217,
-   "seasons": 22
-  },
-  {
-   "mode": "duel",
-   "key": 880009,
-   "print": "cec4dfe40402971f303ab58c",
-   "score": 158,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-01",
-   "print": "a3f802fc8ba80060dc171462",
-   "score": 177,
-   "seasons": 33
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-06",
-   "print": "df19d47547925f921380676b",
-   "score": 140,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 903766,
-   "print": "3d1b8233a7515cc17f8b5d45",
-   "score": 139,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-16",
-   "print": "60f4062206e23e8dea50b7c5",
-   "score": 169,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
    "key": "2028-09-21",
-   "print": "360d0001e6addf7189169c6a",
-   "score": 158,
-   "seasons": 22
+   "print": "09eef7f42d32d66cb299cfd8",
+   "score": 169,
+   "seasons": 34
   },
   {
    "mode": "duel",
-   "key": 927523,
-   "print": "b419fc76ab11a1bacbe4c42c",
-   "score": 165,
-   "seasons": 32
+   "key": 262327,
+   "print": "231ef089fc1e618a02217d1e",
+   "score": 270,
+   "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2030-11-03",
-   "print": "2a4adfd392c0f783222dfc19",
-   "score": 250,
-   "seasons": 27
+   "print": "05cf705ac46838b8fc279ea4",
+   "score": 211,
+   "seasons": 29
   },
   {
    "mode": "daily",
    "key": "2031-12-08",
-   "print": "4511d49a81dc3810393b66e9",
-   "score": 136,
-   "seasons": 26
+   "print": "0d7f32bd4de1fb90d078bdfa",
+   "score": 133,
+   "seasons": 21
   },
   {
    "mode": "duel",
-   "key": 951280,
-   "print": "ffd6e197a0b8846604c6201c",
-   "score": 176,
-   "seasons": 25
+   "key": 286084,
+   "print": "704385a264d39312c49d9f22",
+   "score": 146,
+   "seasons": 22
   },
   {
    "mode": "daily",
    "key": "2027-02-18",
-   "print": "ddfe34ee944d955037601d4d",
-   "score": 133,
-   "seasons": 24
+   "print": "dd3385770c654a7dd5850ffc",
+   "score": 55,
+   "seasons": 1
   },
   {
    "mode": "daily",
    "key": "2028-03-23",
-   "print": "102e40a1fa8f75bab2790e55",
-   "score": 74,
-   "seasons": 6
-  },
-  {
-   "mode": "duel",
-   "key": 975037,
-   "print": "73888ce7ffed78da1a93a56a",
-   "score": 111,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-05",
-   "print": "8b71a62f26a0093b3089c224",
-   "score": 61,
-   "seasons": 0
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-10",
-   "print": "aaa63d569a5f64bfae93d2cd",
-   "score": 175,
-   "seasons": 26
-  },
-  {
-   "mode": "duel",
-   "key": 998794,
-   "print": "3191244e17c1b08cada6a6e0",
-   "score": 178,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-20",
-   "print": "21285faad53c348b61a33ef8",
-   "score": 173,
-   "seasons": 31
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-25",
-   "print": "9b25f7fb8d7fb341be4a6d53",
-   "score": 148,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 1022551,
-   "print": "b04a666595c460d506241fe4",
-   "score": 151,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-07",
-   "print": "a2cfb6143c49a293905c1b33",
-   "score": 116,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-12",
-   "print": "d44aa3b9131481c7c93ecb2a",
-   "score": 184,
+   "print": "1fb9b7ceb5c6ccd771b26727",
+   "score": 167,
    "seasons": 22
   },
   {
    "mode": "duel",
-   "key": 1046308,
-   "print": "485e0654feb525c34e61ace2",
-   "score": 151,
-   "seasons": 35
+   "key": 309841,
+   "print": "cb7a45629995f91a92c5cb9a",
+   "score": 138,
+   "seasons": 25
   },
   {
    "mode": "daily",
-   "key": "2027-02-22",
-   "print": "499c693e83e9b5badf5c17eb",
-   "score": 133,
-   "seasons": 23
+   "key": "2030-05-05",
+   "print": "14fb95dd42cf6a2acf66787b",
+   "score": 212,
+   "seasons": 20
   },
   {
    "mode": "daily",
-   "key": "2028-03-27",
-   "print": "1976b0f4783dd0a74a5816b7",
-   "score": 282,
-   "seasons": 27
+   "key": "2031-06-10",
+   "print": "44cdb113337e9f15fc77f214",
+   "score": 144,
+   "seasons": 25
   },
   {
    "mode": "duel",
-   "key": 1070065,
-   "print": "e91a6149acce9a7356f2ac32",
-   "score": 130,
+   "key": 333598,
+   "print": "02f1595a65bfaedfe08bd043",
+   "score": 176,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-20",
+   "print": "49b6f1375252af9857242b45",
+   "score": 167,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-25",
+   "print": "f774552e755a39690e57e976",
+   "score": 159,
+   "seasons": 25
+  },
+  {
+   "mode": "duel",
+   "key": 357355,
+   "print": "62a78c289ddd48df924ea3a7",
+   "score": 171,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-07",
+   "print": "bc168ccb7cff86030c7e2e75",
+   "score": 145,
    "seasons": 24
   },
   {
    "mode": "daily",
-   "key": "2030-05-09",
-   "print": "85ccb5af6d69c913bd8d24ab",
-   "score": 116,
+   "key": "2031-12-12",
+   "print": "ba059456c861e5ec5a4e7c3d",
+   "score": 217,
+   "seasons": 33
+  },
+  {
+   "mode": "duel",
+   "key": 381112,
+   "print": "af419c64819e2af2a71b3ef9",
+   "score": 98,
    "seasons": 23
   },
   {
    "mode": "daily",
-   "key": "2031-06-14",
-   "print": "ef4f1909adf7226ca1d0174b",
-   "score": 185,
-   "seasons": 20
+   "key": "2027-02-22",
+   "print": "d041d8fb8b7c06d82b35b556",
+   "score": 134,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-27",
+   "print": "82d1906b9800839b2ea44889",
+   "score": 236,
+   "seasons": 22
   },
   {
    "mode": "duel",
-   "key": 1093822,
-   "print": "282c6582e3be756de2e02ce5",
-   "score": 139,
-   "seasons": 21
+   "key": 404869,
+   "print": "1c28d3222818c8f41daf1ede",
+   "score": 179,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-09",
+   "print": "43030b92013bdb2c93f6dc2e",
+   "score": 130,
+   "seasons": 31
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-14",
+   "print": "d36db5108c3bfd40048c344d",
+   "score": 71,
+   "seasons": 0
+  },
+  {
+   "mode": "duel",
+   "key": 428626,
+   "print": "ade18456a0867192f500adc8",
+   "score": 184,
+   "seasons": 22
   },
   {
    "mode": "daily",
    "key": "2027-08-24",
-   "print": "88ff31f321eb1984c74f14d4",
-   "score": 139,
+   "print": "e50cd0e569b8591c4049a542",
+   "score": 150,
    "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2028-09-01",
-   "print": "dc7ec147b22ab589f06d5dc0",
-   "score": 143,
-   "seasons": 24
+   "print": "ae02d6e73116288691d1a971",
+   "score": 197,
+   "seasons": 21
   },
   {
    "mode": "duel",
-   "key": 1117579,
-   "print": "3a46f13775d686f7dc885b39",
-   "score": 122,
-   "seasons": 27
+   "key": 452383,
+   "print": "2fa070ef3f0a2cb2f8e36d3d",
+   "score": 195,
+   "seasons": 34
   },
   {
    "mode": "daily",
    "key": "2030-11-11",
-   "print": "a94fbf69cbde7adb3f0aa8d1",
-   "score": 216,
-   "seasons": 31
+   "print": "45bd2e4f4e728ec6c0671c3e",
+   "score": 217,
+   "seasons": 27
   },
   {
    "mode": "daily",
    "key": "2031-12-16",
-   "print": "34807848297577726a08f96a",
-   "score": 163,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 1141336,
-   "print": "deafd4c58412a7f71b552c20",
-   "score": 193,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-26",
-   "print": "7612c3795f6909b685639dea",
-   "score": 149,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-03",
-   "print": "c5d8af9740967a55925ae01b",
-   "score": 113,
+   "print": "8600f3b3f483ecf264b86771",
+   "score": 146,
    "seasons": 20
   },
   {
    "mode": "duel",
-   "key": 1165093,
-   "print": "569127c80c1030c1ab7ab6df",
-   "score": 180,
-   "seasons": 32
+   "key": 476140,
+   "print": "528379b874e5db5deb82893e",
+   "score": 163,
+   "seasons": 28
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-26",
+   "print": "da80d31090d95479a4654b6c",
+   "score": 123,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-03",
+   "print": "b81068e339de1bac12dc9653",
+   "score": 141,
+   "seasons": 35
+  },
+  {
+   "mode": "duel",
+   "key": 499897,
+   "print": "2cfe1fdcb4a0a0005500d28f",
+   "score": 149,
+   "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2030-05-13",
-   "print": "cb0c5c4ebca22c9b34dff120",
-   "score": 144,
-   "seasons": 23
+   "print": "5e8931de6c1790d2be4df5d4",
+   "score": 127,
+   "seasons": 24
   },
   {
    "mode": "daily",
    "key": "2031-06-18",
-   "print": "a32d270e0af4a7bc5a47e92b",
-   "score": 81,
-   "seasons": 2
+   "print": "bb8a396ef674473f613d4cf5",
+   "score": 74,
+   "seasons": 1
   },
   {
    "mode": "duel",
-   "key": 1188850,
-   "print": "4dbe7b1f65942733157be05f",
-   "score": 98,
-   "seasons": 21
+   "key": 523654,
+   "print": "581250162ca2ec61ae35256a",
+   "score": 136,
+   "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2027-08-28",
-   "print": "77565717989344f5853e217f",
-   "score": 157,
-   "seasons": 22
+   "print": "83eeffc39c0be1f6aaa0a569",
+   "score": 173,
+   "seasons": 20
   },
   {
    "mode": "daily",
    "key": "2028-09-05",
-   "print": "f440c139bd4112f8f61038e9",
-   "score": 217,
-   "seasons": 26
+   "print": "1a35eb97dbcc19d3b39da3f8",
+   "score": 257,
+   "seasons": 19
   },
   {
    "mode": "duel",
-   "key": 1212607,
-   "print": "3c60e5258a6ea1774b104713",
-   "score": 168,
-   "seasons": 24
+   "key": 547411,
+   "print": "f96cd48c75e67a18024fbc45",
+   "score": 204,
+   "seasons": 21
   },
   {
    "mode": "daily",
    "key": "2030-11-15",
-   "print": "141416cbb3907d2443e6de49",
-   "score": 142,
-   "seasons": 26
+   "print": "46053bd3815d2b57b16c20cf",
+   "score": 178,
+   "seasons": 31
   },
   {
    "mode": "daily",
    "key": "2031-12-20",
-   "print": "93448943159ce777f93165b6",
-   "score": 121,
-   "seasons": 24
+   "print": "ec00642ee34925ff920eb32f",
+   "score": 220,
+   "seasons": 25
   },
   {
    "mode": "duel",
-   "key": 1236364,
-   "print": "18039a4c29f048d4c29bd387",
-   "score": 165,
-   "seasons": 23
+   "key": 571168,
+   "print": "4dfad99fd032dd22bc6205a5",
+   "score": 217,
+   "seasons": 34
   },
   {
    "mode": "daily",
    "key": "2027-02-02",
-   "print": "403ae5be73ff5325834f1aea",
-   "score": 148,
-   "seasons": 35
+   "print": "5e2dafb59807cbba34370c30",
+   "score": 160,
+   "seasons": 29
   },
   {
    "mode": "daily",
    "key": "2028-03-07",
-   "print": "d566f0e42a4cdefa2dc2f365",
-   "score": 220,
-   "seasons": 26
+   "print": "686607c877299797add43be7",
+   "score": 196,
+   "seasons": 28
   },
   {
    "mode": "duel",
-   "key": 1260121,
-   "print": "87aaafb4cc0c6be24c588574",
-   "score": 137,
+   "key": 594925,
+   "print": "ac237024045d11a364aac075",
+   "score": 157,
    "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2030-05-17",
-   "print": "475609c4a9bdceb6c8e2fc97",
-   "score": 109,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-22",
-   "print": "ceb8e1239acdddae871610a5",
-   "score": 324,
-   "seasons": 26
-  },
-  {
-   "mode": "duel",
-   "key": 1283878,
-   "print": "873eef8704fbf9e7310e7c28",
-   "score": 171,
-   "seasons": 33
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-04",
-   "print": "e8324fae87fd6e1f1970ecf2",
-   "score": 153,
+   "print": "4d12c823d23acd76b75857b1",
+   "score": 119,
    "seasons": 24
   },
   {
    "mode": "daily",
-   "key": "2028-09-09",
-   "print": "101f524825e66e51fcb0ed7f",
-   "score": 140,
+   "key": "2031-06-22",
+   "print": "2e2523d45ea035a69be5199f",
+   "score": 277,
    "seasons": 23
   },
   {
    "mode": "duel",
-   "key": 1307635,
-   "print": "29e28159be4897cdf3081142",
-   "score": 146,
+   "key": 618682,
+   "print": "f1713b7913ce5b4bdfed2763",
+   "score": 160,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-04",
+   "print": "f1dd85bd30142337a4950507",
+   "score": 196,
    "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-09",
+   "print": "11c59628daebde235915958c",
+   "score": 146,
+   "seasons": 22
+  },
+  {
+   "mode": "duel",
+   "key": 642439,
+   "print": "dcc6723412b6291f96dca53a",
+   "score": 156,
+   "seasons": 21
   },
   {
    "mode": "daily",
    "key": "2030-11-19",
-   "print": "fe96a29ccd0e50e628cd38f3",
-   "score": 113,
-   "seasons": 19
+   "print": "b8c30d88a79005f48bd57063",
+   "score": 151,
+   "seasons": 35
   },
   {
    "mode": "daily",
    "key": "2031-12-24",
-   "print": "b12da943d32ba09338d9860d",
-   "score": 180,
-   "seasons": 34
+   "print": "6ebad9e4636457848208b083",
+   "score": 147,
+   "seasons": 27
   },
   {
    "mode": "duel",
-   "key": 1331392,
-   "print": "e14fcf296eb0bc68c38203d0",
-   "score": 151,
-   "seasons": 28
+   "key": 666196,
+   "print": "c3c6edd7fa39202582c7e6b6",
+   "score": 219,
+   "seasons": 26
   },
   {
    "mode": "daily",
    "key": "2027-02-06",
-   "print": "fe10fe7468038993d37cb066",
-   "score": 176,
+   "print": "4f6d97e6a1e07257127360b2",
+   "score": 122,
    "seasons": 22
   },
   {
    "mode": "daily",
    "key": "2028-03-11",
-   "print": "e637fc4d83b1497ab3b504d3",
-   "score": 95,
-   "seasons": 23
+   "print": "4b1fd0da12a9f19a1ee9075a",
+   "score": 124,
+   "seasons": 24
   },
   {
    "mode": "duel",
-   "key": 1355149,
-   "print": "e5ec64d78e6c0c235f567cd4",
-   "score": 110,
-   "seasons": 29
+   "key": 689953,
+   "print": "3f7aa4e0e79caa47fee8d2e8",
+   "score": 130,
+   "seasons": 33
   },
   {
    "mode": "daily",
    "key": "2030-05-21",
-   "print": "37a7f650d4bebaed4376e69e",
-   "score": 173,
-   "seasons": 34
+   "print": "c6d6afc4f41289b2412ce1a6",
+   "score": 145,
+   "seasons": 21
   },
   {
    "mode": "daily",
    "key": "2031-06-26",
-   "print": "9245d5b3ef04314abc69c80e",
-   "score": 135,
-   "seasons": 25
+   "print": "185976377d578e0576be8bee",
+   "score": 162,
+   "seasons": 24
   },
   {
    "mode": "duel",
-   "key": 1378906,
-   "print": "7b728896d0be4028a7c8ca90",
-   "score": 216,
-   "seasons": 30
+   "key": 713710,
+   "print": "787babfa64346a11f39eb60c",
+   "score": 244,
+   "seasons": 23
   },
   {
    "mode": "daily",
    "key": "2027-08-08",
-   "print": "fad858ecb3a92ec12bd47d97",
-   "score": 112,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-13",
-   "print": "e0b7e58f6e846db0f6ae7798",
-   "score": 189,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 1402663,
-   "print": "9048f5134623c827ece4c57e",
-   "score": 214,
-   "seasons": 28
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-23",
-   "print": "83fde66641659fc7a2337d3d",
-   "score": 146,
-   "seasons": 21
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-28",
-   "print": "bda18fd3fdc4fc463fea0c9c",
-   "score": 217,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 1426420,
-   "print": "43106853b62b22dd5342e061",
-   "score": 113,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-10",
-   "print": "b56517775c7669c10fada320",
-   "score": 69,
-   "seasons": 2
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-15",
-   "print": "4d4b58b607b1ae1a48f1cb0f",
-   "score": 203,
-   "seasons": 29
-  },
-  {
-   "mode": "duel",
-   "key": 1450177,
-   "print": "bacb33668a9a64f8b2554aec",
-   "score": 113,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2030-05-25",
-   "print": "c6955c8aed8a41c169afd25e",
-   "score": 115,
-   "seasons": 20
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-02",
-   "print": "5027b374eeb2a6407d1332a9",
-   "score": 155,
-   "seasons": 31
-  },
-  {
-   "mode": "duel",
-   "key": 1473934,
-   "print": "cfbad04552301f5c46330e04",
-   "score": 149,
-   "seasons": 22
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-12",
-   "print": "e3d018790b007eec689af934",
-   "score": 144,
-   "seasons": 30
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-17",
-   "print": "1362f8fa3727f6ebaa6ada9d",
-   "score": 146,
-   "seasons": 24
-  },
-  {
-   "mode": "duel",
-   "key": 1497691,
-   "print": "54e7499ae222e2e70576a800",
-   "score": 164,
-   "seasons": 26
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-27",
-   "print": "a827d72e112caaefd5ea2557",
-   "score": 174,
+   "print": "2e158ea44b66e13075b53546",
+   "score": 183,
    "seasons": 27
   },
   {
    "mode": "daily",
-   "key": "2031-12-04",
-   "print": "885694e54ffead39e65b3e24",
-   "score": 151,
-   "seasons": 23
-  },
-  {
-   "mode": "duel",
-   "key": 1521448,
-   "print": "91cf794e8d57fd46b5608db9",
-   "score": 138,
-   "seasons": 34
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-14",
-   "print": "ab165b77eaf4917065bbcd09",
-   "score": 155,
+   "key": "2028-09-13",
+   "print": "0b02e82a06d83f80fc0ad769",
+   "score": 163,
    "seasons": 22
   },
   {
-   "mode": "daily",
-   "key": "2028-03-19",
-   "print": "fd9cbee41ba100fb8db7670b",
-   "score": 208,
-   "seasons": 21
-  },
-  {
    "mode": "duel",
-   "key": 1545205,
-   "print": "243d12830d528824395acb94",
-   "score": 116,
-   "seasons": 22
+   "key": 737467,
+   "print": "055c21449676dd8bd4962cf4",
+   "score": 184,
+   "seasons": 20
   },
   {
    "mode": "daily",
-   "key": "2030-05-01",
-   "print": "f692a0a152d1ae44189bc0d7",
-   "score": 188,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-06",
-   "print": "7b0f5371e230f3fa87f5a887",
-   "score": 169,
-   "seasons": 32
-  },
-  {
-   "mode": "duel",
-   "key": 1568962,
-   "print": "7db74d91a40215ae756428b7",
-   "score": 95,
+   "key": "2030-11-23",
+   "print": "f4a3ce342aa2b6382d2af9e2",
+   "score": 199,
    "seasons": 23
   },
   {
    "mode": "daily",
-   "key": "2027-08-16",
-   "print": "49aa26c49accc769b61cbbe7",
-   "score": 180,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-21",
-   "print": "988c925fc04803df7a4d4e87",
-   "score": 117,
-   "seasons": 25
+   "key": "2031-12-28",
+   "print": "9b3cf94366300a2d787fe043",
+   "score": 210,
+   "seasons": 26
   },
   {
    "mode": "duel",
-   "key": 1592719,
-   "print": "bc893b290b180df9c29ae1a9",
-   "score": 236,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-03",
-   "print": "840389daecd8b0ae52407d9b",
-   "score": 250,
-   "seasons": 35
-  },
-  {
-   "mode": "daily",
-   "key": "2031-12-08",
-   "print": "d972387073ef49a8c230396b",
-   "score": 148,
-   "seasons": 25
-  },
-  {
-   "mode": "duel",
-   "key": 1616476,
-   "print": "4435ef5877b800bb0b489bac",
-   "score": 102,
+   "key": 761224,
+   "print": "7853f16a4c9de4d39da73153",
+   "score": 181,
    "seasons": 26
   },
   {
    "mode": "daily",
-   "key": "2027-02-18",
-   "print": "363e68f41def42311a51a45b",
-   "score": 97,
-   "seasons": 23
+   "key": "2027-02-10",
+   "print": "b2e56866557f10a809d12c9d",
+   "score": 197,
+   "seasons": 33
   },
   {
    "mode": "daily",
-   "key": "2028-03-23",
-   "print": "7aefcfca100f506ac4a9a020",
-   "score": 132,
-   "seasons": 24
+   "key": "2028-03-15",
+   "print": "a2410f19a5ceeaf5da6bf9fb",
+   "score": 219,
+   "seasons": 20
   },
   {
    "mode": "duel",
-   "key": 1640233,
-   "print": "d5e395ab9b60c2a179281037",
-   "score": 158,
-   "seasons": 23
+   "key": 784981,
+   "print": "6d709c243d5dd3f3f04fea84",
+   "score": 138,
+   "seasons": 26
   },
   {
    "mode": "daily",
-   "key": "2030-05-05",
-   "print": "08f717e8b92a19dd2c04d503",
-   "score": 68,
-   "seasons": 2
-  },
-  {
-   "mode": "daily",
-   "key": "2031-06-10",
-   "print": "6ada91cb2d5bc19a706a0db2",
-   "score": 146,
+   "key": "2030-05-25",
+   "print": "5b6bdb666f4ff9e398143b41",
+   "score": 121,
    "seasons": 29
   },
   {
-   "mode": "duel",
-   "key": 1663990,
-   "print": "521e831b614ea94a2ff99a55",
-   "score": 110,
-   "seasons": 23
-  },
-  {
    "mode": "daily",
-   "key": "2027-08-20",
-   "print": "577964f85d05e5688b529984",
-   "score": 96,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-25",
-   "print": "ee38bddbb6fdad86aa28420b",
-   "score": 185,
-   "seasons": 31
+   "key": "2031-06-02",
+   "print": "3b7c0f6582c4c3a0948ae231",
+   "score": 155,
+   "seasons": 20
   },
   {
    "mode": "duel",
-   "key": 1687747,
-   "print": "cfdcd8ac2cdd840d373d0ba9",
-   "score": 129,
-   "seasons": 25
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-07",
-   "print": "05792c9012bab78de1515fdc",
+   "key": 808738,
+   "print": "c6c1428cc1628683b0ba00ac",
    "score": 157,
    "seasons": 22
   },
   {
    "mode": "daily",
-   "key": "2031-12-12",
-   "print": "bbff4f33eddd599ddfd52e93",
-   "score": 220,
-   "seasons": 27
+   "key": "2027-08-12",
+   "print": "92da3d2277f28176018e6af7",
+   "score": 97,
+   "seasons": 20
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-17",
+   "print": "004c0773f3907e4ea1d1e57c",
+   "score": 140,
+   "seasons": 22
   },
   {
    "mode": "duel",
-   "key": 1711504,
-   "print": "fb5367aebbb1ed621f5997fb",
-   "score": 110,
-   "seasons": 24
-  },
-  {
-   "mode": "daily",
-   "key": "2027-02-22",
-   "print": "278e101041b1856556ff5f02",
-   "score": 178,
-   "seasons": 35
-  },
-  {
-   "mode": "daily",
-   "key": "2028-03-27",
-   "print": "0468c6b3f6d869ef83b64817",
-   "score": 262,
+   "key": 832495,
+   "print": "c85a3ea3f5dda5c27a7e7905",
+   "score": 251,
    "seasons": 25
   },
   {
-   "mode": "duel",
-   "key": 1735261,
-   "print": "ff9914b6ff80c117054eb245",
-   "score": 115,
+   "mode": "daily",
+   "key": "2030-11-27",
+   "print": "23df600ba9c1ca54ca4b3f49",
+   "score": 151,
    "seasons": 23
   },
   {
    "mode": "daily",
-   "key": "2030-05-09",
-   "print": "4e257a7d128811cee904d237",
-   "score": 141,
+   "key": "2031-12-04",
+   "print": "e180dac63a002208c71e0f4f",
+   "score": 181,
+   "seasons": 32
+  },
+  {
+   "mode": "duel",
+   "key": 856252,
+   "print": "46446a5298c58391e74a835c",
+   "score": 107,
    "seasons": 25
   },
   {
    "mode": "daily",
-   "key": "2031-06-14",
-   "print": "17f9f9b3e432f762b3ea75c6",
-   "score": 237,
-   "seasons": 25
-  },
-  {
-   "mode": "duel",
-   "key": 1759018,
-   "print": "69168ea74a0b7aa08335c923",
-   "score": 236,
-   "seasons": 31
-  },
-  {
-   "mode": "daily",
-   "key": "2027-08-24",
-   "print": "233c37a43325914519ca7d5c",
-   "score": 96,
-   "seasons": 23
-  },
-  {
-   "mode": "daily",
-   "key": "2028-09-01",
-   "print": "c05a2f011bbe5c0f1084c586",
-   "score": 118,
-   "seasons": 26
-  },
-  {
-   "mode": "duel",
-   "key": 1782775,
-   "print": "a48020046ce18b8728f46b0d",
-   "score": 153,
-   "seasons": 21
-  },
-  {
-   "mode": "daily",
-   "key": "2030-11-11",
-   "print": "a8dd38f9033608018deb400a",
+   "key": "2027-02-14",
+   "print": "c951d2f1aebffa20563022fb",
    "score": 139,
    "seasons": 23
   },
   {
    "mode": "daily",
-   "key": "2031-12-16",
-   "print": "91cd66ae4aa06ab67c8392cf",
-   "score": 169,
-   "seasons": 29
+   "key": "2028-03-19",
+   "print": "446e83ccd2488775d6244ebc",
+   "score": 205,
+   "seasons": 22
   },
   {
    "mode": "duel",
-   "key": 1806532,
-   "print": "07ee5bd8bd759f12a75afea2",
-   "score": 119,
+   "key": 880009,
+   "print": "5fdbc403dd779b8142cf75a2",
+   "score": 172,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-01",
+   "print": "da9d933258766e15fc31eacb",
+   "score": 170,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-06",
+   "print": "ee3432b790a6153d58968dc8",
+   "score": 173,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 903766,
+   "print": "16a05d9ea09710eb713171c1",
+   "score": 140,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-16",
+   "print": "d46b886d815ab7aad06cbe35",
+   "score": 136,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-21",
+   "print": "879317de25e1ce260bcc5378",
+   "score": 110,
+   "seasons": 19
+  },
+  {
+   "mode": "duel",
+   "key": 927523,
+   "print": "ee871cb537bf812255b59d1d",
+   "score": 156,
+   "seasons": 30
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-03",
+   "print": "bba50af8feac1ed8e7634369",
+   "score": 186,
+   "seasons": 19
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-08",
+   "print": "2fd14b2d0a9d50c49cbeaa47",
+   "score": 160,
+   "seasons": 24
+  },
+  {
+   "mode": "duel",
+   "key": 951280,
+   "print": "cb8cde7a5bd1fcb6ff2bcb1d",
+   "score": 161,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-18",
+   "print": "f76563874ecdf6a2d15be2f7",
+   "score": 57,
+   "seasons": 1
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-23",
+   "print": "881b4a49c37c425dbbb2a2da",
+   "score": 138,
+   "seasons": 35
+  },
+  {
+   "mode": "duel",
+   "key": 975037,
+   "print": "02128c05e6032d2b72a200a2",
+   "score": 114,
+   "seasons": 21
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-05",
+   "print": "9a6f1124071a4e9d69ca585c",
+   "score": 199,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-10",
+   "print": "9f8e3538f9e2d82afb615c0f",
+   "score": 139,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 998794,
+   "print": "079156378ccc9857b694fca5",
+   "score": 220,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-20",
+   "print": "17551a19e3977116b623c3d4",
+   "score": 140,
+   "seasons": 35
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-25",
+   "print": "5681daac52a9aa224c62e81f",
+   "score": 140,
+   "seasons": 28
+  },
+  {
+   "mode": "duel",
+   "key": 1022551,
+   "print": "b56040f8d87b4ec5a8a1755c",
+   "score": 179,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-07",
+   "print": "6b32ece84441e4a07890b92b",
+   "score": 205,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-12",
+   "print": "c4a048c5087f77574fe35626",
+   "score": 257,
+   "seasons": 19
+  },
+  {
+   "mode": "duel",
+   "key": 1046308,
+   "print": "7dd114fa57ed4c59fe864708",
+   "score": 197,
+   "seasons": 30
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-22",
+   "print": "9c3cb76040994942543269e0",
+   "score": 132,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-27",
+   "print": "df62d340047f61c5defa6262",
+   "score": 300,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1070065,
+   "print": "909a3d3b709f58409771e772",
+   "score": 108,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-09",
+   "print": "cafd08de1cd3909ca102f4c2",
+   "score": 95,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-14",
+   "print": "ad84dc7ce391f4c69fd6e8aa",
+   "score": 181,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1093822,
+   "print": "ee6c006e0fb57b45a39babe4",
+   "score": 197,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-24",
+   "print": "e436b1eb8b8a07bc60003ddf",
+   "score": 139,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-01",
+   "print": "b49bc62e339486cd9649b244",
+   "score": 183,
+   "seasons": 24
+  },
+  {
+   "mode": "duel",
+   "key": 1117579,
+   "print": "d6e7ce386a430e3221deb09e",
+   "score": 126,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-11",
+   "print": "fb79ad826d98281a3402e23d",
+   "score": 197,
+   "seasons": 29
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-16",
+   "print": "da0040b6e00ec71825f93d7c",
+   "score": 144,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1141336,
+   "print": "b8a19e68b7a6b4e94a306752",
+   "score": 199,
    "seasons": 23
   },
   {
    "mode": "daily",
    "key": "2027-02-26",
-   "print": "016b61aa31dd0aa7faacc307",
-   "score": 174,
-   "seasons": 25
+   "print": "1ba513da1367ee263ba27c47",
+   "score": 168,
+   "seasons": 26
   },
   {
    "mode": "daily",
    "key": "2028-03-03",
-   "print": "037fc90caacb81bd23dd95ca",
-   "score": 150,
-   "seasons": 28
+   "print": "c917e05273be398ca8aaa736",
+   "score": 166,
+   "seasons": 24
   },
   {
    "mode": "duel",
-   "key": 1830289,
-   "print": "be88fcf9dd5a150cfa430c2d",
-   "score": 140,
-   "seasons": 19
+   "key": 1165093,
+   "print": "536fdf81a0979174f113f128",
+   "score": 170,
+   "seasons": 33
   },
   {
    "mode": "daily",
    "key": "2030-05-13",
-   "print": "146af82195ecb960b820a1c6",
-   "score": 160,
-   "seasons": 34
+   "print": "9623e7ab24021033e7b567cf",
+   "score": 159,
+   "seasons": 27
   },
   {
    "mode": "daily",
    "key": "2031-06-18",
-   "print": "46c7d3a7a6b1f7c520eb39fa",
-   "score": 75,
+   "print": "72c7e9a3fcfa68829ade58d9",
+   "score": 76,
+   "seasons": 1
+  },
+  {
+   "mode": "duel",
+   "key": 1188850,
+   "print": "85fe6bf5bb116f2d910c07e7",
+   "score": 141,
+   "seasons": 33
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-28",
+   "print": "967d061cb6e98c8ae2d22e96",
+   "score": 170,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-05",
+   "print": "ccf5ef7847f33739a750eabd",
+   "score": 255,
+   "seasons": 35
+  },
+  {
+   "mode": "duel",
+   "key": 1212607,
+   "print": "9efacecea91f73e0e349f54b",
+   "score": 185,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-15",
+   "print": "12e46fd522db6d4031a77f47",
+   "score": 146,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-20",
+   "print": "5062a6e871f26c063cc21277",
+   "score": 174,
+   "seasons": 26
+  },
+  {
+   "mode": "duel",
+   "key": 1236364,
+   "print": "13524df94b2bfce113288870",
+   "score": 211,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-02",
+   "print": "252f81e987741f3a76a3fd39",
+   "score": 154,
+   "seasons": 34
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-07",
+   "print": "f2fed17bd8afe83fb9f9341a",
+   "score": 189,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1260121,
+   "print": "2eb4f1c6abcb6d384fd9b3b2",
+   "score": 144,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-17",
+   "print": "1441a6c951d62863247b58bc",
+   "score": 124,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-22",
+   "print": "86f111d0972b932b10130f56",
+   "score": 278,
+   "seasons": 26
+  },
+  {
+   "mode": "duel",
+   "key": 1283878,
+   "print": "abbc91bda953859a292af0a0",
+   "score": 180,
+   "seasons": 35
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-04",
+   "print": "495d87db894cac2d7acf3075",
+   "score": 155,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-09",
+   "print": "953156a883ddf9a69c8b40f4",
+   "score": 103,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1307635,
+   "print": "7803c57299e54d406c772800",
+   "score": 114,
+   "seasons": 20
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-19",
+   "print": "9497e7a471945603536ff475",
+   "score": 104,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-24",
+   "print": "d74f8e8fc631b9fbe2cc2902",
+   "score": 179,
+   "seasons": 35
+  },
+  {
+   "mode": "duel",
+   "key": 1331392,
+   "print": "7bd3a6e24773695ee73ec475",
+   "score": 70,
+   "seasons": 1
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-06",
+   "print": "519d012bf4c8dc9212381993",
+   "score": 156,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-11",
+   "print": "33a8745826d90d1eec63b968",
+   "score": 167,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1355149,
+   "print": "bfccde5dd6ce3c1e2e7d3ba7",
+   "score": 143,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-21",
+   "print": "e914fd58c499b9d0b85b3c0a",
+   "score": 192,
+   "seasons": 33
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-26",
+   "print": "75047eda8ec87e90274e0a30",
+   "score": 170,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1378906,
+   "print": "63853ff99c59babeeeb545eb",
+   "score": 214,
+   "seasons": 27
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-08",
+   "print": "6b67f6519a15349a44bcc54c",
+   "score": 105,
+   "seasons": 21
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-13",
+   "print": "f8960cc1320cc61bf22a2e68",
+   "score": 185,
+   "seasons": 24
+  },
+  {
+   "mode": "duel",
+   "key": 1402663,
+   "print": "54140137acede1e74cd59ca4",
+   "score": 228,
+   "seasons": 30
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-23",
+   "print": "87e963885f8a308be811f57d",
+   "score": 143,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-28",
+   "print": "742a90668ca912cde5326e9f",
+   "score": 218,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1426420,
+   "print": "2500e89349e66ee318f2677e",
+   "score": 114,
+   "seasons": 20
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-10",
+   "print": "2222673ca2c07cb05db8f119",
+   "score": 137,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-15",
+   "print": "e90489de834c29c158f29d21",
+   "score": 243,
+   "seasons": 34
+  },
+  {
+   "mode": "duel",
+   "key": 1450177,
+   "print": "8f795d499f269f1590be01da",
+   "score": 152,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-25",
+   "print": "2ed6220af7b5fdd0c713dbe1",
+   "score": 178,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-02",
+   "print": "8158f73f73dcd4b30f39774c",
+   "score": 92,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1473934,
+   "print": "1ab6be18f205db1e993472cd",
+   "score": 114,
+   "seasons": 21
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-12",
+   "print": "644a4f697078430115fcc131",
+   "score": 168,
+   "seasons": 30
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-17",
+   "print": "668ecc0640b57aab83dfab56",
+   "score": 143,
+   "seasons": 24
+  },
+  {
+   "mode": "duel",
+   "key": 1497691,
+   "print": "6f3bd04eac90aaf2951c15c0",
+   "score": 143,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-27",
+   "print": "dca3f06d8cd3301d763b5f28",
+   "score": 155,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-04",
+   "print": "db2dc3f02f5913eb1be489b8",
+   "score": 194,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1521448,
+   "print": "835ed819f646695962b3682f",
+   "score": 175,
+   "seasons": 35
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-14",
+   "print": "8de56e03a880152e30f25282",
+   "score": 135,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-19",
+   "print": "e0d05f3dc04cdf208b8751d6",
+   "score": 243,
+   "seasons": 29
+  },
+  {
+   "mode": "duel",
+   "key": 1545205,
+   "print": "51217b2bfd96d6c135f0eb6c",
+   "score": 144,
+   "seasons": 25
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-01",
+   "print": "fccf37e431d4a7fde2241f16",
+   "score": 252,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-06",
+   "print": "4fcc4eac2c412f5dca0940d2",
+   "score": 185,
+   "seasons": 33
+  },
+  {
+   "mode": "duel",
+   "key": 1568962,
+   "print": "81687204e9cb329a21248691",
+   "score": 113,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-16",
+   "print": "e58be7ef08dd96c8c6f7860b",
+   "score": 156,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-21",
+   "print": "6747909c4674751607c1dc92",
+   "score": 124,
+   "seasons": 22
+  },
+  {
+   "mode": "duel",
+   "key": 1592719,
+   "print": "cbad90749eb92479d425096f",
+   "score": 148,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-03",
+   "print": "b6eda0d0f63f90fc96519345",
+   "score": 199,
+   "seasons": 31
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-08",
+   "print": "bfc18bcaf968ad8264d103cd",
+   "score": 143,
+   "seasons": 27
+  },
+  {
+   "mode": "duel",
+   "key": 1616476,
+   "print": "0f9f2e22b8994d7832856e26",
+   "score": 135,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-18",
+   "print": "8b679c9a0ff41813f780c085",
+   "score": 56,
+   "seasons": 1
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-23",
+   "print": "66700a505362726852687375",
+   "score": 169,
+   "seasons": 25
+  },
+  {
+   "mode": "duel",
+   "key": 1640233,
+   "print": "94e77fdcd2dc07cc032199e7",
+   "score": 155,
+   "seasons": 32
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-05",
+   "print": "5d9f24e08dc59687ac0e804e",
+   "score": 243,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-10",
+   "print": "a5904ae97deb3e4e7630e776",
+   "score": 185,
+   "seasons": 24
+  },
+  {
+   "mode": "duel",
+   "key": 1663990,
+   "print": "7a8e0ea1a10d8d7e19392ad6",
+   "score": 120,
+   "seasons": 20
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-20",
+   "print": "043622f9015e6bb34d368711",
+   "score": 123,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-25",
+   "print": "5c31a3cab681e438f43e3339",
+   "score": 108,
+   "seasons": 26
+  },
+  {
+   "mode": "duel",
+   "key": 1687747,
+   "print": "71add8a76fe007c4739501d2",
+   "score": 116,
+   "seasons": 22
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-07",
+   "print": "ec6e3156fefc4c5d6887f8dc",
+   "score": 133,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-12",
+   "print": "5dfef9cdd552b1e5641f3c8d",
+   "score": 201,
+   "seasons": 25
+  },
+  {
+   "mode": "duel",
+   "key": 1711504,
+   "print": "1aeea8232ca1f97b78d3da68",
+   "score": 157,
+   "seasons": 27
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-22",
+   "print": "f31774db699bcd08de7b3b36",
+   "score": 251,
+   "seasons": 34
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-27",
+   "print": "6c365b6063dfcdb4e7d8d087",
+   "score": 286,
+   "seasons": 23
+  },
+  {
+   "mode": "duel",
+   "key": 1735261,
+   "print": "8987d57fa79873884e30bf25",
+   "score": 148,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-09",
+   "print": "c07c2a14592b21502e8ac871",
+   "score": 95,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-14",
+   "print": "9a10b2e661b0605b74ecd829",
+   "score": 216,
+   "seasons": 25
+  },
+  {
+   "mode": "duel",
+   "key": 1759018,
+   "print": "85010ec562362bbc1d3c53a3",
+   "score": 231,
+   "seasons": 34
+  },
+  {
+   "mode": "daily",
+   "key": "2027-08-24",
+   "print": "ca1b09c7e97fe3a0e4114d16",
+   "score": 106,
+   "seasons": 26
+  },
+  {
+   "mode": "daily",
+   "key": "2028-09-01",
+   "print": "686a95df2f1048e7d91ae18b",
+   "score": 172,
+   "seasons": 25
+  },
+  {
+   "mode": "duel",
+   "key": 1782775,
+   "print": "15d5bd20688c7b99a6e4899a",
+   "score": 161,
+   "seasons": 29
+  },
+  {
+   "mode": "daily",
+   "key": "2030-11-11",
+   "print": "0d701beb26da2216b44963a4",
+   "score": 223,
+   "seasons": 21
+  },
+  {
+   "mode": "daily",
+   "key": "2031-12-16",
+   "print": "ead7626d1de6347a7c5726b3",
+   "score": 112,
+   "seasons": 20
+  },
+  {
+   "mode": "duel",
+   "key": 1806532,
+   "print": "b2c237b29980dfe35ec6f512",
+   "score": 114,
+   "seasons": 24
+  },
+  {
+   "mode": "daily",
+   "key": "2027-02-26",
+   "print": "3794944ab3c37e88a5756040",
+   "score": 176,
+   "seasons": 27
+  },
+  {
+   "mode": "daily",
+   "key": "2028-03-03",
+   "print": "8911197e1d3908d84b2c5176",
+   "score": 127,
+   "seasons": 21
+  },
+  {
+   "mode": "duel",
+   "key": 1830289,
+   "print": "88675d95e9b09f4dab647d4f",
+   "score": 202,
+   "seasons": 23
+  },
+  {
+   "mode": "daily",
+   "key": "2030-05-13",
+   "print": "2aa73a7c3f37118959c5ef45",
+   "score": 163,
+   "seasons": 30
+  },
+  {
+   "mode": "daily",
+   "key": "2031-06-18",
+   "print": "490b24f8256ac502c424f9d1",
+   "score": 74,
    "seasons": 1
   },
   {
    "mode": "duel",
    "key": 1854046,
-   "print": "5938585580b1db5abcc1a886",
-   "score": 194,
-   "seasons": 28
+   "print": "71a2b50d5d2d84b3f8dbe7ab",
+   "score": 181,
+   "seasons": 26
   },
   {
    "mode": "daily",
    "key": "2027-08-28",
-   "print": "182e80ea8115b0586966f413",
-   "score": 171,
-   "seasons": 27
+   "print": "a5b996c4db2ddc1139a13091",
+   "score": 251,
+   "seasons": 29
   },
   {
    "mode": "daily",
    "key": "2028-09-05",
-   "print": "85a0eeb53cc038f7fb552334",
-   "score": 208,
-   "seasons": 24
+   "print": "005edd279249ea9d1becfb7c",
+   "score": 158,
+   "seasons": 25
   },
   {
    "mode": "duel",
    "key": 1877803,
-   "print": "a572ca2c59402c96f1302dc4",
-   "score": 102,
+   "print": "465e8347c11f001220fafff2",
+   "score": 164,
    "seasons": 34
   },
   {
    "mode": "daily",
    "key": "2030-11-15",
-   "print": "89f530b00946af75bcffb031",
-   "score": 178,
-   "seasons": 23
+   "print": "3e000b90d4e321179bdd8b58",
+   "score": 167,
+   "seasons": 25
   },
   {
    "mode": "daily",
    "key": "2031-12-20",
-   "print": "1b83e1d52274f15af100c1f6",
-   "score": 153,
-   "seasons": 24
+   "print": "244c7ef4aa208a8b4b284145",
+   "score": 192,
+   "seasons": 26
   },
   {
    "mode": "duel",
    "key": 1901560,
-   "print": "146dafb21219397436843e17",
-   "score": 109,
-   "seasons": 25
+   "print": "f5857cd83468e41227fd357a",
+   "score": 139,
+   "seasons": 24
   }
  ]
 }

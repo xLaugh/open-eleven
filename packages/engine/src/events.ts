@@ -11,7 +11,7 @@ import { countryOf, clubHomeOf, lvlOf } from "./clubs";
 import { ovr, hasTrait } from "./player";
 import type { CareerState, Club, EventOption, Fx, GameEvent } from "./types";
 import { langOf, foreignLangFor, spokenLangs } from "./languages";
-import { CLUBS, EVENTS } from "@open-eleven/content";
+import { BALANCE, CLUBS, EVENTS } from "@open-eleven/content";
 
 // --- Sélection d'événement --------------------------------------------
 // Les langues vivent dans languages.ts ; on les réexporte pour ceux qui les cherchaient ici.
@@ -132,6 +132,35 @@ export function pickEvent(s: CareerState) {
     return prio;
   }
   const pool = EVENTS.filter((ev) => !ev.priority && eventEligible(s, ev));
+  if (pool.length === 0) return null;
+  const ev = weightedRandom(pool, (e) => e.w || 10);
+  if (ev.once !== false) s.usedEvents.push(ev.id);
+  return ev;
+}
+
+// --- Deuxième événement de saison (« saison charnière ») ------------------
+// Appelé APRÈS la résolution du premier événement, au même point dans le
+// chemin interactif (game.ts onResultContinue) et dans le rejeu serveur
+// (challenge.ts replayRun) : le rng() consommé ici doit l'être des deux
+// côtés, dans le même ordre, sous peine de faire diverger le rejeu.
+export function secondEventThisSeason(s: CareerState): boolean {
+  // Année de Coupe du Monde avec le joueur en sélection : toujours charnière.
+  if (isWorldCupYear(s.year) && s.natTeam && !s.natTeam.retired && ((s.natTeam.caps || 0) > 0 || s.natTeam.active)) return true;
+  return rng() < BALANCE.secondEventChance;
+}
+
+// Un événement « sûr » en deuxième position : aucun fx qui ouvrirait un
+// écran de choix supplémentaire (transfert avec liste d'offres, prêt,
+// retraite, fin de carrière) — le journal de choix reste à une entrée.
+function safeSecondFx(ev: GameEvent): boolean {
+  return (ev.options || []).every((o) => (o.outcomes || []).every((x) => {
+    const fx = (x.fx || {}) as Fx;
+    return !fx.transfer && !fx.loan && !fx.retire && !fx.end;
+  }));
+}
+
+export function pickSecondEvent(s: CareerState): GameEvent | null {
+  const pool = EVENTS.filter((ev) => !ev.priority && eventEligible(s, ev) && safeSecondFx(ev));
   if (pool.length === 0) return null;
   const ev = weightedRandom(pool, (e) => e.w || 10);
   if (ev.once !== false) s.usedEvents.push(ev.id);

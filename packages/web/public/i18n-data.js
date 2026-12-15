@@ -5581,5 +5581,8 @@ window.I18N_DATA = { en: {
  "Vos coéquipiers, eux, ont progressé : les consignes vous échappent encore un peu.": "Your teammates, for their part, have improved: the instructions still slip past you a little.",
  "Cours de langue et choix mélangés": "Language classes and shuffled choices",
  "Trois nouveaux événements de langue à l'étranger : un tandem avec un coéquipier local, une application travaillée chaque soir, ou un stage intensif pendant la trêve — chacun avec son coût et son bénéfice.": "Three new language events abroad: a tandem with a local teammate, an app practised every evening, or an intensive camp during the break — each with its cost and its payoff.",
- "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "The order of a choice's options is now shuffled on screen: always picking the same position no longer gives an edge."
+ "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "The order of a choice's options is now shuffled on screen: always picking the same position no longer gives an edge.",
+ "Deux choix certaines saisons": "Two choices in some seasons",
+ "Certaines saisons sont charnières : année de Coupe du Monde quand vous êtes en sélection, ou une saison où le destin insiste. Un deuxième événement peut alors s'ajouter au premier — une décision de plus avant de jouer la saison.": "Some seasons are pivotal: a World Cup year when you're in the squad, or a season where fate insists. A second event can then follow the first — one more decision before playing the season.",
+ "Ce deuxième événement n'entraîne jamais de transfert ni de prêt à sa suite : le choix reste net, et la saison se poursuit.": "This second event never leads to a transfer or a loan: the choice stays clean, and the season goes on."
 } };

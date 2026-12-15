@@ -5572,7 +5572,10 @@ window.I18N_DATA = { es: {
  "Vos coéquipiers, eux, ont progressé : les consignes vous échappent encore un peu.": "Tus compañeros, por su parte, han mejorado: las instrucciones aún se te escapan un poco.",
  "Cours de langue et choix mélangés": "Clases de idioma y opciones mezcladas",
  "Trois nouveaux événements de langue à l'étranger : un tandem avec un coéquipier local, une application travaillée chaque soir, ou un stage intensif pendant la trêve — chacun avec son coût et son bénéfice.": "Tres nuevos eventos de idioma en el extranjero: un tándem con un compañero local, una aplicación que se practica cada noche o un curso intensivo durante las vacaciones — cada uno con su coste y su beneficio.",
- "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "El orden de las opciones de una elección ahora se mezcla en pantalla: elegir siempre la misma posición ya no da ventaja."
+ "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "El orden de las opciones de una elección ahora se mezcla en pantalla: elegir siempre la misma posición ya no da ventaja.",
+ "Deux choix certaines saisons": "Dos decisiones en algunas temporadas",
+ "Certaines saisons sont charnières : année de Coupe du Monde quand vous êtes en sélection, ou une saison où le destin insiste. Un deuxième événement peut alors s'ajouter au premier — une décision de plus avant de jouer la saison.": "Algunas temporadas son decisivas: un año de Mundial cuando estás en la selección, o una temporada en la que el destino insiste. Entonces puede añadirse un segundo evento al primero: una decisión más antes de jugar la temporada.",
+ "Ce deuxième événement n'entraîne jamais de transfert ni de prêt à sa suite : le choix reste net, et la saison se poursuit.": "Este segundo evento nunca conlleva un traspaso ni una cesión: la decisión sigue siendo neta y la temporada continúa."
 } };
 window.I18N_UI = { es: {
   "Écrivez une carrière de footballeur, saison après saison.": "Escribe una carrera de futbolista, temporada tras temporada.",

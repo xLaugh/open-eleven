@@ -4,7 +4,7 @@ import { rng, setSeed } from "./rng";
 import { rollPotential } from "./potential";
 import { academyOffers } from "./academy";
 import { newCareer } from "./career";
-import { pickEvent, resolveOption } from "./events";
+import { pickEvent, resolveOption, secondEventThisSeason, pickSecondEvent } from "./events";
 import { resolveWcFinal } from "./international";
 import { playSeason, resolveSeasonMoment } from "./season";
 import { advanceYear } from "./offseason";
@@ -70,6 +70,15 @@ export function replayRun(seed: number, prof: Profile, choices: number[]) {
     if (ev) {
       const res = resolveOption(s, ev.options[next()] || ev.options[0]);
       if (s.careerEnded) break;
+      // 2ᵉ événement en saison charnière — MIROIR EXACT de onResultContinue
+      // (game.ts) : même test, même ordre de consommation du rng et du journal.
+      if (secondEventThisSeason(s)) {
+        const ev2 = pickSecondEvent(s);
+        if (ev2) {
+          resolveOption(s, ev2.options[next()] || ev2.options[0]);
+          if (s.careerEnded) break;
+        }
+      }
       if (res.outcome.fx && res.outcome.fx.transfer && !res.outcome.fx.transfer.direct) {
         const t = offersFor(s, res.outcome.fx.transfer);
         const ch = next();

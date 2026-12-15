@@ -5572,7 +5572,10 @@ window.I18N_DATA = { ar: {
  "Vos coéquipiers, eux, ont progressé : les consignes vous échappent encore un peu.": "زملاؤك، من جهتهم، تقدموا: لا تزال التعليمات تفلت منك قليلًا.",
  "Cours de langue et choix mélangés": "دروس اللغة وخيارات مختلطة",
  "Trois nouveaux événements de langue à l'étranger : un tandem avec un coéquipier local, une application travaillée chaque soir, ou un stage intensif pendant la trêve — chacun avec son coût et son bénéfice.": "ثلاثة أحداث لغوية جديدة في الخارج: مقابلة مع زميل محلي، تطبيق يُتدرب عليه كل مساء، أو معسكر مكثف أثناء العطلة — لكل منها كلفته وفائدته.",
- "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "أصبح ترتيب خيارات الاختيار يُخلط عند العرض: اختيار الموضع نفسه دائمًا لم يعد يجلب ميزة."
+ "L'ordre des options d'un choix est désormais mélangé à l'affichage : choisir toujours la même position ne donne plus d'avantage.": "أصبح ترتيب خيارات الاختيار يُخلط عند العرض: اختيار الموضع نفسه دائمًا لم يعد يجلب ميزة.",
+ "Deux choix certaines saisons": "اختياران في بعض المواسم",
+ "Certaines saisons sont charnières : année de Coupe du Monde quand vous êtes en sélection, ou une saison où le destin insiste. Un deuxième événement peut alors s'ajouter au premier — une décision de plus avant de jouer la saison.": "بعض المواسم حاسمة: سنة كأس العالم وأنت في المنتخب، أو موسم يصر فيه القدر. فيمكن عندها أن يلي الحدث الأول حدث ثانٍ — قرار إضافي قبل خوض الموسم.",
+ "Ce deuxième événement n'entraîne jamais de transfert ni de prêt à sa suite : le choix reste net, et la saison se poursuit.": "هذا الحدث الثاني لا يؤدي أبدًا إلى انتقال أو إعارة: يبقى القرار واضحًا ويستمر الموسم."
 } };
 window.I18N_UI = { ar: {
   "Écrivez une carrière de footballeur, saison après saison.": "اكتب مسيرة لاعب كرة قدم، موسمًا بعد موسم.",

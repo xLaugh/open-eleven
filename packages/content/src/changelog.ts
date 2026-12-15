@@ -19,6 +19,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "10.97",
+    date: "2026-12-14",
+    title: "Deux choix certaines saisons",
+    items: [
+      { kind: "new", text: "Certaines saisons sont charnières : année de Coupe du Monde quand vous êtes en sélection, ou une saison où le destin insiste. Un deuxième événement peut alors s'ajouter au premier — une décision de plus avant de jouer la saison." },
+      { kind: "balance", text: "Ce deuxième événement n'entraîne jamais de transfert ni de prêt à sa suite : le choix reste net, et la saison se poursuit." },
+    ],
+  },
+  {
     version: "10.96",
     date: "2026-12-14",
     title: "Cours de langue et choix mélangés",

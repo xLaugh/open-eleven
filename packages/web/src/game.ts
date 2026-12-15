@@ -17,6 +17,7 @@ import { Engine } from "@open-eleven/engine";
   let R = null; // rival
   let setup: any = {}; // choix de création en cours
   let currentEvent = null;
+  let secondEventDone = false; // une saison = au plus un 2ᵉ événement « charnière »
   let lastOutcome = null;
   let lastMovedTo = null; // club d'un transfert "direct" (fx.transfer.direct), déjà appliqué par resolveOption
   let lastReport = null;
@@ -839,9 +840,14 @@ import { Engine } from "@open-eleven/engine";
     if (G.careerEnded) { finalize(); return; }
     saveCurrentGame(); // point de reprise propre : début de saison, avant le tirage d'événement
     updateHeader();
+    secondEventDone = false; // réarmé à chaque saison
     currentEvent = E.pickEvent(G);
     if (!currentEvent) { proceedToSeason(); return; }
+    showEventCard(currentEvent);
+  }
 
+  function showEventCard(ev) {
+    currentEvent = ev;
     // Les options conditionnelles (statut, réputation…) ne sont montrées
     // que si le joueur y a accès : les portes de sortie dépendent du vécu.
     // L'ordre d'AFFICHAGE est mélangé (shuffled) : seul l'index original,
@@ -885,6 +891,14 @@ import { Engine } from "@open-eleven/engine";
 
   function onResultContinue() {
     if (G.careerEnded) { finalize(); return; }
+    // Saison charnière : un 2ᵉ événement avant de jouer la saison — MIROIR
+    // EXACT de replayRun (challenge.ts) : même test, même ordre de consommation
+    // du rng et du choiceLog (chooseOption pousse l'index comme pour le 1ᵉʳ).
+    if (!secondEventDone && E.secondEventThisSeason(G)) {
+      secondEventDone = true;
+      const ev2 = E.pickSecondEvent(G);
+      if (ev2) { showEventCard(ev2); return; }
+    }
     // Les transferts "direct" ont déjà été appliqués par resolveOption — pour
     // CE joueur, irréversible. Mode salle : un vote A POSTERIORI décide si
     // les 3 autres suivent (candidats [clubId, "stay"], réutilise le moteur
