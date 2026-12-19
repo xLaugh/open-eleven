@@ -15,7 +15,7 @@ import { LEVELS } from "./clubs";
 import { BALANCE } from "./balance";
 import { CHANGELOG } from "./changelog";
 import { COUNTRIES, LANGUAGES } from "./countries";
-import { EVENTS, MICRO_EVENTS } from "./events";
+import { EVENTS, MICRO_EVENTS, PRESS_EVENT } from "./events";
 import { KEY_MOMENTS } from "./moments";
 import { NATIONALITIES } from "./nations";
 import { ARCHETYPES, ENTOURAGES, LIFESTYLES, ORIGINS, POSITIONS, ROLES, TRAITS, TRAJECTORIES } from "./profile";
@@ -37,7 +37,7 @@ export const TEXT_KEYS = new Set([
 
 /** Structures imbriquées : seules les propriétés de TEXT_KEYS (et les tables « labels ») se traduisent. */
 export const TRANSLATABLE_STRUCTURES: Record<string, unknown> = {
-  EVENTS, MICRO_EVENTS, KEY_MOMENTS, STORIES, BADGES, BADGE_CATS, DAILY_QUESTS, WEEKLY_CHALLENGES, LEGEND_QUESTS,
+  EVENTS, MICRO_EVENTS, PRESS_EVENT, KEY_MOMENTS, STORIES, BADGES, BADGE_CATS, DAILY_QUESTS, WEEKLY_CHALLENGES, LEGEND_QUESTS,
   TRAITS, ARCHETYPES, POSITIONS, ORIGINS, LIFESTYLES, ENTOURAGES, TRAJECTORIES, AWARDS, COMPETITIONS,
   // Les coupes secondaires, la supercoupe et le Ballon d'Or continental s'affichent au palmarès :
   // elles ne figuraient pas dans cette liste, et restaient donc en français en anglais.

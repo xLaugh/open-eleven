@@ -18,6 +18,7 @@ import { Engine } from "@open-eleven/engine";
   let setup: any = {}; // choix de création en cours
   let currentEvent = null;
   let secondEventDone = false; // une saison = au plus un 2ᵉ événement « charnière »
+  let pressFlow = false; // la carte affichée est l'interview d'après-match → retour au récap
   let lastOutcome = null;
   let lastMovedTo = null; // club d'un transfert "direct" (fx.transfer.direct), déjà appliqué par resolveOption
   let lastReport = null;
@@ -891,6 +892,9 @@ import { Engine } from "@open-eleven/engine";
 
   function onResultContinue() {
     if (G.careerEnded) { finalize(); return; }
+    // L'interview d'après-match (affichée depuis processMomentQueue) ramène au
+    // récap de saison, pas à la saison suivante — MIROIR de replayRun.
+    if (pressFlow) { pressFlow = false; renderRecap(lastReport); return; }
     // Saison charnière : un 2ᵉ événement avant de jouer la saison — MIROIR
     // EXACT de replayRun (challenge.ts) : même test, même ordre de consommation
     // du rng et du choiceLog (chooseOption pousse l'index comme pour le 1ᵉʳ).
@@ -970,6 +974,10 @@ import { Engine } from "@open-eleven/engine";
   function processMomentQueue() {
     const entry = lastReport.pendingMoments && lastReport.pendingMoments.shift();
     if (!entry) {
+      // Interview d'après-match si la saison est notée ≥ 8 — MIROIR EXACT de
+      // replayRun (challenge.ts) : même test, même ordre de choiceLog.
+      const pe = E.pressEvent(G, lastReport);
+      if (pe) { pressFlow = true; showEventCard(pe); return; }
       if (lastReport.firstCap && !lastReport.firstCapShown) { lastReport.firstCapShown = true; renderFirstCap(lastReport); }
       else if (lastReport.wc) renderWorldCup(lastReport);
       else if (lastReport.cont) renderContinental(lastReport);
@@ -1075,7 +1083,7 @@ import { Engine } from "@open-eleven/engine";
           E.applyTransfer(G, offers[Number(btn.dataset.offer)]);
         }
         updateHeader();
-        if (window) nextSeason();
+        if (window) maybePreSeasonCamp();
         else proceedToSeason();
       });
     });
@@ -1831,12 +1839,12 @@ import { Engine } from "@open-eleven/engine";
         // Note d'équipe de la saison suivante : OVR moyen publié par la salle pour celle-ci.
         try { G.room.teamRating = E.teamRatingFromOvr(await globalThis.OpenElevenRoom.teamOvr(G.room.id, seasonYear)); } catch (_) { /* repli : saison moyenne */ }
         updateHeader();
-        nextSeason();
+        maybePreSeasonCamp();
       });
       return;
     }
     if (window) { renderTransferChoice(window.offers, window); return; }
-    nextSeason();
+    maybePreSeasonCamp();
   }
 
   // Fin de carrière sur blessure (déclenchée en fin de saison par le moteur) :
@@ -1864,6 +1872,39 @@ import { Engine } from "@open-eleven/engine";
     if (rivalsMode() && G.room.barrierYear !== G.year) { rivalsBarrier(); return; }
     E.advanceYear(G);
     renderSeasonEvent();
+  }
+
+  // Stage de pré-saison à l'étranger (intersaison) — MIROIR EXACT de replayRun
+  // (challenge.ts) : même test campDueThisSeason, même ordre de rng et de
+  // choiceLog (0 = rester au club, 1..3 = destination). Hors mode salle.
+  function maybePreSeasonCamp() {
+    if (G.careerEnded || G.room || !E.campDueThisSeason(G)) { nextSeason(); return; }
+    const camps = E.campOffersFor(G);
+    if (!camps.length) { nextSeason(); return; }
+    const STYLE_ICON = { t: "⚽", p: "💪", m: "🧠", c: "✨" };
+    const STYLE_NAME = { t: T("Technique"), p: T("Physique"), m: T("Mental"), c: T("Charisme") };
+    const buttons = [`<button class="opt-btn" data-camp="0"><span class="opt-hint">${T("Rester")}</span>${T("Pré-saison au club, avec le groupe")}</button>`]
+      .concat(camps.map((c, i) => {
+        const country = COUNTRIES.find((x) => x.id === c.countryId);
+        const flag = country ? flagHtml(country) : "";
+        const lang = E.langName(E.langOf(c.countryId));
+        return `<button class="opt-btn" data-camp="${i + 1}"><span class="opt-hint">${STYLE_ICON[c.style]} ${STYLE_NAME[c.style]}</span>${flag} ${esc(country ? country.name : c.countryId)} — 🗣️ ${esc(capitalize(lang))}</button>`;
+      })).join("");
+    showCard(`
+      <div class="card-tag"><span class="card-icon">✈️</span> ${T("Stage de pré-saison")} · ${G.age} ${T("ans")}</div>
+      <p class="event-text">${T("Partez préparer votre saison à l'étranger : la langue du pays progresse fortement et un style de jeu est travaillé, mais le voyage coûte en forme et en argent.")}</p>
+      <div class="event-options">${buttons}</div>
+    `);
+    $("game-card").querySelectorAll(".opt-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (lockOptions()) return; // anti-double-clic : protège le choiceLog
+        const ch = Number(btn.dataset.camp);
+        if (G.duel || G.dailyDate) G.choiceLog.push(ch); // journal de duel (0 = rester)
+        if (ch > 0 && camps[ch - 1]) E.applyCamp(G, camps[ch - 1]);
+        updateHeader();
+        nextSeason();
+      });
+    });
   }
 
   // --- Panthéon (persistance inter-parties) --------------------------------------

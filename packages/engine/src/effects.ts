@@ -128,6 +128,18 @@ export function applyFx(s: CareerState, fx: Fx) {
     const weeks = applyInjury(s, fx.inj); // modulation traits + répartition saison/chronique + fragilité
     chips.push({ label: `🩹 ${weeks} semaines d'absence`, kind: "bad" });
   }
+  // Soigne des semaines d'indisponibilité (rééducation) : d'abord la saison en
+  // cours, puis la blessure chronique. Jamais sous zéro.
+  if (fx.heal) {
+    let remaining = fx.heal;
+    const before = (s.injuryWeeks || 0) + (s.chronicWeeks || 0);
+    const cutSeason = Math.min(s.injuryWeeks || 0, remaining);
+    s.injuryWeeks = (s.injuryWeeks || 0) - cutSeason;
+    remaining -= cutSeason;
+    s.chronicWeeks = Math.max(0, (s.chronicWeeks || 0) - remaining);
+    const healed = before - ((s.injuryWeeks || 0) + (s.chronicWeeks || 0));
+    if (healed > 0) chips.push({ label: tx(s, "chipHeal", { n: healed }), kind: "good" });
+  }
   if (fx.chronic) {
     let w = fx.chronic;
     if (hasTrait(s, "ironman")) w = Math.round(w * 0.6);

@@ -606,6 +606,16 @@ export function playSeason(s: CareerState) {
       }
     }
   }
+  // Record de buts du club battu cette saison : drapeau posé une fois par club
+  // et par carrière, pour ne pas le réécrire à chaque saison suivante.
+  const rg = (s.club.recordGoals || 0);
+  if (rg && s.totals.goals >= rg && !s.flags["record_" + s.club.id]) {
+    s.flags["record_" + s.club.id] = true;
+    s.rep = clamp(s.rep + 5, 0, 100);
+    const line = tx(s, "recordBeaten", { n: rg });
+    report.lines.push({ text: line, impact: 5 });
+    s.history.push({ age: s.age, text: tx(s, "recordBeatenHist", { n: s.totals.goals }), impact: 5 });
+  }
   return report;
 }
 

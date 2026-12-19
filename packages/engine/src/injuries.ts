@@ -22,7 +22,7 @@ export function applyInjury(s: CareerState, rawWeeks: number, forceBig?: boolean
   s.seasonInjuryWeeks = (s.seasonInjuryWeeks || 0) + thisSeason;
   if (weeks > cap) s.chronicWeeks = (s.chronicWeeks || 0) + (weeks - cap);
   const big = forceBig != null ? forceBig : weeks >= BALANCE.injury.severeThreshold;
-  if (big) { s.flags.big_injury = true; s.injuryHistory = (s.injuryHistory || 0) + 1; }
+  if (big) { s.flags.big_injury = true; s.flags.rehab_due = true; s.injuryHistory = (s.injuryHistory || 0) + 1; }
   return weeks;
 }
 // Tirage de blessure de la saison. rng : occurrence TOUJOURS ; si touché,

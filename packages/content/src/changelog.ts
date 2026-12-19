@@ -19,6 +19,17 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "10.98",
+    date: "2026-12-14",
+    title: "Records de club, rééducation, interviews et stages à l'étranger",
+    items: [
+      { kind: "new", text: "Record du club : chaque club a désormais son record de buts. En approchant du vôtre, un événement vous demande si vous le chassez — et s'il est battu, il entre dans l'histoire de la carrière." },
+      { kind: "new", text: "Rééducation : après une blessure grave, un choix de protocole s'impose — prudent, intensif (risque de rechute), ou séance par séance avec le kiné." },
+      { kind: "new", text: "Interview d'après-match : après une saison notée 8 ou plus, à vous de choisir votre déclaration — humble, provocante, ou pas de déclaration du tout." },
+      { kind: "new", text: "Stage de pré-saison à l'étranger : en intersaison, partez préparer votre saison dans un autre pays. La langue du pays progresse fortement et un style de jeu est travaillé, mais le voyage coûte en forme et en argent. Proposé d'office à l'arrivée dans un pays dont vous ne parlez pas la langue." },
+    ],
+  },
+  {
     version: "10.97",
     date: "2026-12-14",
     title: "Deux choix certaines saisons",

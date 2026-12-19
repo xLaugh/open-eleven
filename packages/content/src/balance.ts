@@ -193,6 +193,7 @@ const BALANCE_VALUES = {
   contBaseChampion: 0.6, // sacre continental : plus accessible que le Mondial (moins d'équipes)
   earlyEndChance: 0.008, // fin de carrière brutale (16-18 ans), par saison
   secondEventChance: 0.15, // proba d'un DEUXIÈME événement dans la saison (saison « charnière » ; en plus, toute année de CDM avec le joueur en sélection)
+  preSeasonCampChance: 0.25, // proba de se voir proposer un stage de pré-saison à l'étranger (en plus : systématique à l'arrivée dans un pays dont on ne parle pas la langue)
   // --- Ballon d'Or (modèle à points de saison, cf. engine.rollBallon) ---
   // Volontairement RARE : un sacre doit rester un événement, même pour un
   // très grand joueur (cible ~1 carrière sur 5 qui atteint le sommet).

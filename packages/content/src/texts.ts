@@ -175,6 +175,13 @@ export const ENGINE_TEXT: Record<string, string> = {
   academyAbroad: "Centre étranger — un cran au-dessus, mais loin des vôtres dès 16 ans : le mal du pays vous attend",
   youngExile: "Parti à l'étranger à 16 ans : les premiers mois loin des siens sont rudes.",
 
+  chipHeal: "💪 {n} semaine(s) d'indisponibilité en moins",
+  campDone: "Stage de pré-saison en {country} : la langue progresse, le jeu aussi.",
+
+  // --- Record du club (cf. engine/season.ts) ---
+  recordBeaten: "🏟️ Record de buts de {club} battu ({n} buts) ! Le stade scande votre nom.",
+  recordBeatenHist: "Record de buts de {club} battu : {n} buts dans l'histoire du club.",
+
   // --- Langues (cf. engine/languages.ts) ---
   chipLang: "🗣️ +{n} en {lang}",
   langLearning: "🗣️ La barrière de la langue pèse encore : {lang}, {level} %. Vous progressez.",

@@ -1307,3 +1307,13 @@ export const CLUBS_BY_LEVEL: Record<LevelId, Club[]> = LEVEL_ORDER.reduce((acc, 
   acc[lvl] = CLUBS.filter((c) => c.level === lvl);
   return acc;
 }, {} as Record<LevelId, Club[]>); // construit dynamiquement pour tous les niveaux (regional, d3, d2, d1, elite)
+
+// Record de buts de chaque club : dérivé du niveau (un record d'élite vaut plus
+// qu'un record régional) avec une variation déterministe par id, pour que deux
+// clubs du même niveau n'aient pas exactement le même chiffre.
+const RECORD_BASE: Record<LevelId, number> = { regional: 8, d4: 11, d3: 15, d2: 20, d1: 26, elite: 34 };
+function hashId(id: string): number { let h = 0; for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0; return h; }
+for (const c of CLUBS) {
+  if (c.recordGoals == null) c.recordGoals = RECORD_BASE[c.level] + (hashId(c.id) % 6);
+  if (!c.recordHolder) c.recordHolder = "légende du club";
+}

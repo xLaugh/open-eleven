@@ -10,7 +10,7 @@ import { generateName, newCareer } from "./career";
 import { dualNatOf, dualPartnersOf } from "./nationality";
 import { renderText } from "./text";
 import { applyFx } from "./effects";
-import { eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf, secondEventThisSeason, pickSecondEvent } from "./events";
+import { eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf, secondEventThisSeason, pickSecondEvent, pressEvent } from "./events";
 import { keyMomentFor, keyMomentSuccess, playKeyMoment } from "./moments";
 import { isWorldCupYear, bestNatRuns, natRunsOfYear,playWorldCup, resolveWcFinal, isContinentalYear, playContinental, isNationsLeagueYear, playNationsLeague, isOlympicYear, playOlympics, isArabCupYear, playArabCup, regionalGamesOf, playRegionalGames } from "./international";
 import { playingTimeFactor, roleForClub, roleOf } from "./role";
@@ -32,6 +32,7 @@ import { hasEliteClubs, leagueRange, seasonCupTier, simulatedRank, tierForRank }
 import { dailyObjective, objectiveStars, starsDaily, rankedFresh, rankedStep, rankedLabel, RANKED_LEGEND } from "./stars";
 import { shopOffersFor, buyItem, hasPurchase } from "./shop";
 import { FLUENT, langOf, langName, langsOf, langStatus, spokenLangs } from "./languages";
+import { campDueThisSeason, campOffersFor, applyCamp } from "./camp";
 import { ENGINE_VERSION } from "./version";
 import { BALANCE } from "@open-eleven/content";
 
@@ -42,7 +43,7 @@ export const Engine = {
   fmtMoney, rollPotential, potStars, prodigyChance, pickTrajectory, academyOffers,
   generateName, newCareer, ovr, hasTrait, renderText, applyFx,
   eventEligible, pickEvent, optionEligible, resolveOption, netImpact, toneOf,
-  secondEventThisSeason, pickSecondEvent,
+  secondEventThisSeason, pickSecondEvent, pressEvent,
   keyMomentFor, keyMomentSuccess, playKeyMoment, isWorldCupYear,
   bestNatRuns, // meilleur parcours par compétition de sélection (fiche finale)
   natRunsOfYear, // tournois de sélection d'une année (historique saison par saison)
@@ -60,6 +61,7 @@ export const Engine = {
   hashInt, dailyChallenge, dailySeedFor, duelChallenge, replayDaily, replayDuel, scoreDaily, scoreDuel,
   dailyObjective, objectiveStars, starsDaily, rankedFresh, rankedStep, rankedLabel, RANKED_LEGEND, // étoiles du défi et ranked (cf. stars.ts)
   FLUENT, langOf, langName, langsOf, langStatus, spokenLangs, // langues apprises en carrière (cf. languages.ts)
+  campDueThisSeason, campOffersFor, applyCamp, // stage de pré-saison à l'étranger (cf. camp.ts)
   ENGINE_VERSION,
   BALANCE_REF: BALANCE,
 };

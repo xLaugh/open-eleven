@@ -6085,6 +6085,46 @@ export const EVENTS: GameEvent[] = [
       ] },
     ],
   },
+  // ══════════════ RECORD DU CLUB (v10.98) — à la fin : l'ordre du tableau fixe le tirage ══════════════
+  {
+    id: "ev_club_record_chase", cat: "Club", icon: "🏟️", w: 40,
+    cond: { recordChase: true },
+    text: "Les statistiques du club circulent dans la presse : vous n'êtes qu'à quelques buts du record de buts de {club}. Toute la ville ne parle que de ça.",
+    options: [
+      { label: "Chasser le record, match après match", hint: "Gloire", outcomes: [
+        { weight: 60, text: "Vous prenez chaque tir au but un peu plus tôt. La stat grimpe, et les tribunes rugissent.", fx: { rep: 5, mor: 4, t: 1 } },
+        { weight: 40, text: "Forcer à ce point use les jambes : une contracture arrive en fin de match.", fx: { rep: 2, form: -4, inj: 4 } },
+      ] },
+      { label: "Jouer collectif, le record suivra tout seul", outcomes: [
+        { weight: 70, text: "Vous cédez le penalty à un coéquipier : le vestiaire adore, et votre jeu s'en ressent.", fx: { team: 5, m: 2, mor: 2 } },
+        { weight: 30, text: "Le collectif paie moins que prévu : la presse note votre manque de tranchant.", fx: { rep: -2, m: 1 } },
+      ] },
+      { label: "Ne pas y penser : un record ne se force pas", hint: "Sagesse", outcomes: [
+        { weight: 65, text: "Vous jouez libéré, sans arrière-pensée. Belle saison, et un record égalé sans le viser.", fx: { m: 3, form: 3, mor: 3 } },
+        { weight: 35, text: "Sans l'obsession du chiffre, les buts viennent moins : la saison reste correcte.", fx: { mor: 1, t: 1 } },
+      ] },
+    ],
+  },
+  // ══════════════ RÉÉDUCATION (v10.98) — à la fin : l'ordre du tableau fixe le tirage ══════════════
+  {
+    id: "ev_rehab", cat: "Médical", icon: "🩹", w: 50,
+    cond: { flag: "rehab_due" },
+    text: "La saison dernière, une blessure grave vous a tenu éloigné des terrains. Le staff médical vous convoque : le protocole de reprise se décide maintenant, et il engage votre saison.",
+    options: [
+      { label: "Reprise prudente avec le staff médical", hint: "Sûr", outcomes: [
+        { weight: 70, text: "Six semaines de soins sérieux : vous revenez solide, un peu moins affûté.", fx: { heal: 6, form: -2, clearFlag: "rehab_due" } },
+        { weight: 30, text: "Le protocole est long… mais aucune mauvaise surprise.", fx: { heal: 4, m: 2, clearFlag: "rehab_due" } },
+      ] },
+      { label: "Reprise intensive : vous connaissez votre corps", hint: "Risqué", outcomes: [
+        { weight: 55, text: "Dix semaines gagnées d'un coup. Le corps a suivi, de justesse.", fx: { heal: 10, rep: 2, clearFlag: "rehab_due" } },
+        { weight: 45, text: "Trop vite : la rechute arrive deux semaines plus tard, plus grave.", fx: { heal: 3, inj: 8, mor: -5, clearFlag: "rehab_due" } },
+      ] },
+      { label: "Séance par séance avec le kiné", outcomes: [
+        { weight: 65, text: "Quatre semaines gagnées, et surtout la tête tranquille : la blessure chronique s'efface.", fx: { heal: 4, m: 2, mor: 2, clearFlag: "rehab_due" } },
+        { weight: 35, text: "La prudence a un prix : la forme reviendra lentement.", fx: { heal: 3, form: -3, clearFlag: "rehab_due" } },
+      ] },
+    ],
+  },
 ];
 
 /* ============================================================
@@ -6155,3 +6195,27 @@ export const MICRO_EVENTS = [
   { id: "mi_vet_selfies", aMin: 34, aMax: 40, w: 4, text: "Après le match, les joueurs adverses font la queue pour un selfie avec vous.", fx: { rep: 2, mor: 2 } },
   { id: "mi_vet_birthday_banner", aMin: 34, aMax: 40, w: 4, text: "Pour votre anniversaire, le virage déploie une banderole géante : « Éternel ».", fx: { mor: 3, rep: 1 } },
 ];
+
+/* ============================================================
+   INTERVIEW D'APRÈS-MATCH (v10.98) — micro-choix de presse, proposé
+   après une saison notée 8 ou plus (cf. engine pressEvent). Construit
+   à la volée par le moteur, hors du tirage pondéré des événements.
+   ============================================================ */
+export const PRESS_EVENT: GameEvent = {
+  id: "ev_press", cat: "Médias", icon: "🎙️", w: 0,
+  text: "Grosse performance ce soir : les micros se tendent à la sortie du terrain. Que dites-vous ?",
+  options: [
+    { label: "« On a gagné ensemble, bravo à tous. »", hint: "Humble", outcomes: [
+      { weight: 70, text: "Le vestiaire adore. La presse salue votre fair-play.", fx: { team: 4, mor: 3, rep: 2 } },
+      { weight: 30, text: "Correct, sans éclat : personne ne retiendra la déclaration.", fx: { mor: 1 } },
+    ] },
+    { label: "« La différence aujourd'hui, c'est moi. »", hint: "Provocation", outcomes: [
+      { weight: 50, text: "Buzz immédiat : les uns adorent, les autres dénoncent l'arrogance.", fx: { rep: 6, mor: 3, team: -4, coach: -3 } },
+      { weight: 50, text: "Le coach et le vestiaire n'ont pas apprécié la sortie.", fx: { rep: 2, team: -6, coach: -5, mor: -2 } },
+    ] },
+    { label: "Pas de déclaration, on file au vestiaire", hint: "Silence", outcomes: [
+      { weight: 60, text: "La presse invente une histoire de tensions internes. Rien de grave.", fx: { rep: -1, mor: 1 } },
+      { weight: 40, text: "Le capitaine prend la parole à votre place : il marque des points.", fx: { team: 2, rep: 1 } },
+    ] },
+  ],
+};

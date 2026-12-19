@@ -4,7 +4,7 @@ import { rng, setSeed } from "./rng";
 import { rollPotential } from "./potential";
 import { academyOffers } from "./academy";
 import { newCareer } from "./career";
-import { pickEvent, resolveOption, secondEventThisSeason, pickSecondEvent } from "./events";
+import { pickEvent, resolveOption, secondEventThisSeason, pickSecondEvent, pressEvent } from "./events";
 import { resolveWcFinal } from "./international";
 import { playSeason, resolveSeasonMoment } from "./season";
 import { advanceYear } from "./offseason";
@@ -12,6 +12,7 @@ import { offersFor, loanOffersFor, applyLoan, transferWindow, applyTransfer, ren
 import { computeCareerScore } from "./ending";
 import { shopOffersFor, buyItem } from "./shop";
 import { sponsorDealDue, sponsorOffersFor, applySponsorDeal } from "./sponsors";
+import { campDueThisSeason, campOffersFor, applyCamp } from "./camp";
 import type { Profile, SeasonReport } from "./types";
 import { BALANCE, ENTOURAGES, LIFESTYLES, NATIONALITIES, ORIGINS, POSITIONS } from "@open-eleven/content";
 
@@ -101,6 +102,13 @@ export function replayRun(seed: number, prof: Profile, choices: number[]) {
       resolveWcFinal(s, report, opt ? opt.id : null);
     }
     if (s.careerEnded) break;
+    // Interview d'après-match (saison notée ≥ 8) — MIROIR EXACT de
+    // processMomentQueue (game.ts) : même test, même consommation du journal.
+    const pe = pressEvent(s, report);
+    if (pe) {
+      resolveOption(s, pe.options[next()] || pe.options[0]);
+      if (s.careerEnded) break;
+    }
     if (s.retiring || s.age >= BALANCE.ageMax) break;
     // Dépenses (panneau facultatif du bilan de saison) : une entrée de journal dès qu'un
     // achat était possible, −1 si le joueur n'a rien acheté.
@@ -135,6 +143,13 @@ export function replayRun(seed: number, prof: Profile, choices: number[]) {
       const ch = next();
       if (window.offers.length && ch >= 0) applyTransfer(s, window.offers[ch] || window.offers[0]);
       else if (window.contractUp) renewContract(s, window);
+    }
+    // Stage de pré-saison à l'étranger — MIROIR EXACT de maybePreSeasonCamp
+    // (game.ts) : même test, même ordre de rng et de journal (0 = rester).
+    if (campDueThisSeason(s)) {
+      const camps = campOffersFor(s);
+      const ch = next();
+      if (ch > 0 && camps[ch - 1]) applyCamp(s, camps[ch - 1]);
     }
     advanceYear(s);
   }

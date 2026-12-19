@@ -9,9 +9,9 @@ import { natClubFloorOk } from "./nationality";
 import { offersFor, applyTransfer } from "./transfers";
 import { countryOf, clubHomeOf, lvlOf } from "./clubs";
 import { ovr, hasTrait } from "./player";
-import type { CareerState, Club, EventOption, Fx, GameEvent } from "./types";
+import type { CareerState, Club, EventOption, Fx, GameEvent, SeasonReport } from "./types";
 import { langOf, foreignLangFor, spokenLangs } from "./languages";
-import { BALANCE, CLUBS, EVENTS } from "@open-eleven/content";
+import { BALANCE, CLUBS, EVENTS, PRESS_EVENT } from "@open-eleven/content";
 
 // --- Sélection d'événement --------------------------------------------
 // Les langues vivent dans languages.ts ; on les réexporte pour ceux qui les cherchaient ici.
@@ -97,6 +97,12 @@ export function eventEligible(s: CareerState, ev: GameEvent) {
     if (seasonsHere < c.minClubSeasons) return false;
   }
   if (c.chance != null && rng() > c.chance) return false;
+  // recordChase : le joueur approche du record de buts de SON club (à 3 buts près,
+  // pas encore battu, record du club actuel pas déjà pris dans cette carrière).
+  if (c.recordChase === true) {
+    const rg = (s.club as Club).recordGoals || 0;
+    if (!rg || s.totals.goals < rg - 3 || s.totals.goals >= rg || s.flags["record_" + s.club.id]) return false;
+  }
   return true;
 }
 
@@ -165,6 +171,16 @@ export function pickSecondEvent(s: CareerState): GameEvent | null {
   const ev = weightedRandom(pool, (e) => e.w || 10);
   if (ev.once !== false) s.usedEvents.push(ev.id);
   return ev;
+}
+
+// --- Interview d'après-match ----------------------------------------------
+// Proposée après une saison notée 8 ou plus. Hors tirage pondéré : événement
+// construit à la volée depuis le contenu (PRESS_EVENT). Appelé au même point
+// dans le chemin interactif (game.ts processMomentQueue) et dans le rejeu
+// (challenge.ts replayRun) — d'où la consommation du journal via next().
+export function pressEvent(s: CareerState, report: SeasonReport | null): GameEvent | null {
+  if (!report || (report.rating || 0) < 8) return null;
+  return PRESS_EVENT;
 }
 
 // Résout une option : tirage pondéré + application. Les transferts

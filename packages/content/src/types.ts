@@ -31,6 +31,9 @@ export interface Club {
   countryId: string;
   colors?: string;
   img?: string;
+  /** Record de buts du club (toutes compétitions) et son détenteur — rempli par défaut selon le niveau. */
+  recordGoals?: number;
+  recordHolder?: string;
 }
 
 export interface Nationality {
